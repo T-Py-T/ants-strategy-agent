@@ -60,8 +60,14 @@ class AdvancedBot:
         hunted = []
 
         # Continue standing orders from previous turn (from GreedyBot)
+        my_ants = set(ants.my_ants())
         for order in self.standing_orders:
             ant_loc, _, dest_loc, order_type = order
+            # An ant killed after its last move leaves its order behind. The
+            # engine rejects an order from that empty square as "not player
+            # ant", and the order would still claim a destination and a target.
+            if ant_loc not in my_ants:
+                continue
             if (
                 (order_type == HILL and dest_loc in ants.enemy_hills())
                 or (order_type == FOOD and dest_loc in ants.food())
