@@ -61,7 +61,7 @@ done so it is not committed.
 | Destination | What it holds |
 |-------------|---------------|
 | [`results/current-evidence-v1/`](../results/current-evidence-v1/) | Retained quick benchmark packet: frozen workload, raw and deterministic results, replay, and hash manifest. |
-| `results/policy-comparison-v1/` | Multi-seed AdvancedBot versus InfluenceBot comparison packet tracked in [issue #120](https://github.com/T-Py-T/ants-strategy-agent/issues/120); its README states what the comparison does and does not establish. |
+| [`results/policy-comparison-v1/`](../results/policy-comparison-v1/) | Multi-seed, seat-swapped AdvancedBot versus InfluenceBot comparison packet ([issue #120](https://github.com/T-Py-T/ants-strategy-agent/issues/120)); [`docs/STRATEGY_LINEAGE.md`](STRATEGY_LINEAGE.md#retained-comparison-policy-comparison-v1) states what it does and does not establish. |
 | [`docs/STRATEGY_LINEAGE.md`](STRATEGY_LINEAGE.md) | Policy inventory and attribution, and what must be measured before the default policy changes. |
 | [`docs/OPEN_PROBLEMS.md`](OPEN_PROBLEMS.md) | Scoped open and held work, with the evidence that would close each item. |
 | [`docs/DEPENDENCY_UPDATES.md`](DEPENDENCY_UPDATES.md) | How dependency and Dependabot updates are reviewed, and when evidence packets must be refreshed. |

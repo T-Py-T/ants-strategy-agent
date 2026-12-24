@@ -34,8 +34,10 @@ uv run make test
 ```
 
 `pre-commit` is enforced in two places: locally, through the installed hook and
-`scripts/ci-local.sh` where the repository provides it, and in CI whenever
-GitHub Actions runs for a pull request. Hosted Actions runs can be held by
+[`scripts/ci-local.sh`](scripts/ci-local.sh), and in CI whenever GitHub Actions
+runs for a pull request. CI calls the same script, so
+`RUN_INTEGRATION=1 ./scripts/ci-local.sh` reproduces the hosted hooks, unit
+tests, and integration game locally. Hosted Actions runs can be held by
 account billing, so a pull request may arrive without hosted results. The local
 gate is therefore mandatory: run it and report its result in the pull request
 rather than relying on hosted checks.

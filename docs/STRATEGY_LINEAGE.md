@@ -48,6 +48,62 @@ winner requires retained, multi-map, multi-seed results from the preserved Java
 bot or a validated faithful port; the existing isolated Java run does not meet
 that bar. The README lists the current benchmark results and their limitations.
 
+## Retained comparison: `policy-comparison-v1`
+
+[`../results/policy-comparison-v1/`](../results/policy-comparison-v1/) is the
+first retained comparison against the bar above. The matrix is frozen in
+[`../benchmarks/policy-comparison-v1.json`](../benchmarks/policy-comparison-v1.json)
+and was run by `scripts/compare_policies.py` at commit
+`31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9`:
+
+- maps: `maps/maze/maze_02p_01.map`, `maps/maze/maze_02p_02.map`, and
+  `maps/random_walk/random_walk_02p_01.map`;
+- seeds 42, 101, and 202, used as both engine and player seed;
+- a 300-turn cap with the `playgame.py` default rules; and
+- each map and seed played twice with the seats swapped, so each policy
+  starts as `player_0` in 9 games and as `player_1` in 9: 18 games in all.
+
+The packet reports all six measurements above. Its observed counts:
+
+| Measurement | `AdvancedBot` | `InfluenceBot` |
+| --- | --- | --- |
+| Wins, losses, draws | 0, 11, 7 | 11, 0, 7 |
+| Mean score differential | -1.56 | +1.56 |
+| Engine errors, crashes, timeouts | 0, 0, 0 | 0, 0, 0 |
+| Orders rejected by the engine | 132, all "not player ant" | 0 |
+| Games eliminated | 6 | 0 |
+| Own hills lost, opposing hills razed | 6, 0 | 0, 6 |
+| Mean peak ants | 10.7 | 64.9 |
+| Mean food gathered | 10.6 | 117.2 |
+| Mean explored fraction of the map | 16% | 90% |
+
+By map, all 6 games on `maze_02p_01` ended in 1-1 draws at the turn cap.
+`InfluenceBot` won 5 of 6 games on `maze_02p_02`, with one draw at the cap,
+and all 6 games on `random_walk_02p_01`. Of the 9 seat-swapped pairs,
+`InfluenceBot` won both games in 5, won one and drew one in 1, and 3 were
+level. No pair was split by seat. Two runs at the same commit produced the same
+game records.
+
+What it establishes: on this exact revision, matrix, and rule set,
+`InfluenceBot` scored at least as high as `AdvancedBot` in every game, from
+both seats. It also had no rejected orders, and its growth, coverage, and
+survival counts were higher.
+
+What it does not establish:
+
+- It is not a universal winner claim. Three of the bundled two-player maps,
+  three seeds, and one 300-turn horizon bound every number above; on one of the
+  three maps neither policy separated within the cap.
+- It does not change the default. `AdvancedBot` remains the default policy
+  until broader maps (including the multi-hill mazes), games with more than
+  two players, the 1000-turn competition horizon, more seeds, and opponents
+  beyond these two are measured.
+- It says nothing about the historical Xathis winner or the partial
+  `XathisBot` port.
+- Turn time is wall-clock, so a much slower or heavily loaded machine can turn
+  a slow move into a timeout and change a result. Reproduce from the packet
+  README before repeating any count.
+
 ## Algorithmic baseline versus reinforcement learning
 
 The algorithmic policies are deterministic, inspectable baselines. The future

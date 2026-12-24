@@ -26,8 +26,10 @@ make pytest
 uv run make test
 ```
 
-Where the repository provides `scripts/ci-local.sh`, `./scripts/ci-local.sh`
-runs the hosted CI checks locally and can stand in for these commands. Run the
+[`scripts/ci-local.sh`](../scripts/ci-local.sh) runs the same steps as hosted
+CI and can stand in for these commands:
+`RUN_INTEGRATION=1 ./scripts/ci-local.sh` runs the hooks, the unit tests, and
+the integration game. Run the
 gate locally even when hosted GitHub Actions also runs: hosted runs can be
 unavailable, for example when account billing holds them, and a green hosted
 check does not replace the local gate.
@@ -50,7 +52,7 @@ applies.
 | Kind of change | Examples | Packet refresh |
 |----------------|----------|----------------|
 | Development or CI only | GitHub Actions pins; `pytest`, `pytest-cov`, `pre-commit`; the `analysis` extras (`pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`) when they only feed tests and offline analysis | Not required. The gate must pass and the manifest check below must still pass. |
-| Runtime, Python floor, engine, or runner | `colorama`; the `requires-python` floor or the `Dockerfile` base image; anything under `src/`; `scripts/benchmark.py` | Re-run the frozen workloads. Refresh the packet when a manifest hash or a deterministic result changes. |
+| Runtime, Python floor, engine, or runner | `colorama`; the `requires-python` floor or the `Dockerfile` base image; anything under `src/` or `maps/`; `scripts/benchmark.py` or `scripts/compare_policies.py` | Re-run the frozen workloads. Refresh the packet when a manifest hash or a deterministic result changes. |
 
 ### Manifest check
 
@@ -79,6 +81,14 @@ EOF
 
 A development or CI update that makes this check report changed hashes is not
 development-only: treat it as a runtime change.
+
+The unit suite runs the same check for every retained packet, including
+`results/policy-comparison-v1/` and its spec, in
+[`tests/test_evidence_packets.py`](../tests/test_evidence_packets.py):
+
+```bash
+uv run --all-extras pytest tests/test_evidence_packets.py
+```
 
 ### Re-running a frozen workload
 
