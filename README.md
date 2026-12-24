@@ -201,10 +201,10 @@ machine-readable aggregate and per-game results, raw runner output, the
 four-player replay shown above, an environment record, and a manifest that
 hashes every file. It records 14 games against fixed local opponents, all
 draws. That is the whole observed result: no wins, and no claim that the bot
-is strong or weak. It was refreshed at the current code revision after the
-previous recorded commit stopped sharing history with `main`; the refreshed
-run reproduced the same deterministic result and replay. The packet's own
-[README](results/current-evidence-v1/README.md) explains how to reproduce it.
+is strong or weak. It was last refreshed after a fix to `bot.py` changed the
+bot under test; the refreshed run reproduced the same deterministic result and
+replay. The packet's own [README](results/current-evidence-v1/README.md)
+explains how to reproduce it.
 
 [`results/policy-comparison-v1/`](results/policy-comparison-v1/) compares the
 two main policies head to head. `scripts/compare_policies.py` played

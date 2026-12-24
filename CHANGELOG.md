@@ -28,3 +28,13 @@
   general strength claim and does not change the default policy.
 - Added `tests/test_evidence_packets.py`, which checks both packets' manifests,
   pinned input hashes, environment records, and deterministic results.
+- Fixed `AdvancedBot` reissuing the standing order of an ant that had died. The
+  engine rejected each such order as "not player ant": 132 times in
+  `policy-comparison-v1` before the fix and none after it.
+  `tests/test_advanced_bot_standing_orders.py` covers the case against the real
+  engine.
+- Refreshed both packets at commit `d2b621ce`, because each pins the bot's
+  hash. `current-evidence-v1` reproduced the same deterministic result and
+  replay. In `policy-comparison-v1` every game kept its win, loss, or draw and
+  `InfluenceBot` stays at 11 wins, 0 losses, and 7 draws; turn counts, scores,
+  and growth and survival counts changed in some games.

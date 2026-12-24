@@ -39,17 +39,17 @@ The repository already provides a local path from code to evidence:
 | Packet integrity checks | [`tests/test_evidence_packets.py`](tests/test_evidence_packets.py) | The unit suite checks both packets' manifests, pinned input hashes, environment records, and deterministic projections. |
 | Open inventory | [`docs/OPEN_PROBLEMS.md`](docs/OPEN_PROBLEMS.md) | Authoritative list of open and held work; this roadmap does not duplicate or relabel inventory closure criteria. |
 
-The `current-evidence-v1` packet records commit `31e1bc41` and 14 draws under
-its declared quick benchmark — not a universal strength claim. It replaces the
-earlier record of commit `69bc75d6`, which no longer shares history with
-`main`; the deterministic result and replay did not change. See
+The `current-evidence-v1` packet records commit `d2b621ce` and 14 draws under
+its declared quick benchmark — not a universal strength claim. It was refreshed
+because the `AdvancedBot` standing-order fix changed the bot under test; the
+deterministic result and replay did not change. See
 [`results/current-evidence-v1/README.md`](results/current-evidence-v1/README.md)
 for the exact observed result.
 
 The `policy-comparison-v1` packet records 18 games at the same commit:
 `InfluenceBot` 11 wins, 0 losses, 7 draws against `AdvancedBot`, with 0 engine
-errors. It is bounded by three maps, three seeds, and a 300-turn cap, and it
-does not change the default policy. See
+errors and 0 orders rejected by the engine. It is bounded by three maps, three
+seeds, and a 300-turn cap, and it does not change the default policy. See
 [`results/policy-comparison-v1/README.md`](results/policy-comparison-v1/README.md).
 
 ## Planned work
@@ -63,7 +63,7 @@ review clarity, not priority commitment.
 
 | Item | Label | Intent |
 | --- | --- | --- |
-| Refresh or extend `current-evidence-v1` when `main` materially changes bot, engine, or benchmark behavior | `GAP` | Keep the versioned packet, manifest, raw output, and replay aligned with the revision being reviewed. Last refreshed at `31e1bc41`; [`docs/DEPENDENCY_UPDATES.md`](docs/DEPENDENCY_UPDATES.md) says when a refresh is required. |
+| Refresh or extend `current-evidence-v1` when `main` materially changes bot, engine, or benchmark behavior | `GAP` | Keep the versioned packet, manifest, raw output, and replay aligned with the revision being reviewed. Last refreshed at `d2b621ce`; [`docs/DEPENDENCY_UPDATES.md`](docs/DEPENDENCY_UPDATES.md) says when a refresh is required. |
 | Pre-declare comparison matrix (maps, opponents, seeds, turn cap) before presenting new matchup evidence | `GAP` | Reduce ad hoc benchmark scope; retain all raw outcomes and configuration. |
 | Re-run retained workloads from a clean checkout and confirm manifest hashes before repeating a claim | `UNTESTED` | Standard reproduction check for any new or updated evidence packet. |
 

@@ -54,7 +54,7 @@ that bar. The README lists the current benchmark results and their limitations.
 first retained comparison against the bar above. The matrix is frozen in
 [`../benchmarks/policy-comparison-v1.json`](../benchmarks/policy-comparison-v1.json)
 and was run by `scripts/compare_policies.py` at commit
-`31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9`:
+`d2b621ce1dabfc45aaca04cff9b3dc57934a6375`:
 
 - maps: `maps/maze/maze_02p_01.map`, `maps/maze/maze_02p_02.map`, and
   `maps/random_walk/random_walk_02p_01.map`;
@@ -70,11 +70,11 @@ The packet reports all six measurements above. Its observed counts:
 | Wins, losses, draws | 0, 11, 7 | 11, 0, 7 |
 | Mean score differential | -1.56 | +1.56 |
 | Engine errors, crashes, timeouts | 0, 0, 0 | 0, 0, 0 |
-| Orders rejected by the engine | 132, all "not player ant" | 0 |
-| Games eliminated | 6 | 0 |
+| Orders rejected by the engine | 0 | 0 |
+| Games eliminated | 7 | 0 |
 | Own hills lost, opposing hills razed | 6, 0 | 0, 6 |
-| Mean peak ants | 10.7 | 64.9 |
-| Mean food gathered | 10.6 | 117.2 |
+| Mean peak ants | 10.6 | 65.4 |
+| Mean food gathered | 10.7 | 116.8 |
 | Mean explored fraction of the map | 16% | 90% |
 
 By map, all 6 games on `maze_02p_01` ended in 1-1 draws at the turn cap.
@@ -84,10 +84,17 @@ and all 6 games on `random_walk_02p_01`. Of the 9 seat-swapped pairs,
 level. No pair was split by seat. Two runs at the same commit produced the same
 game records.
 
+The packet was refreshed at this commit after a fix to `AdvancedBot`. The
+earlier run, at commit `31e1bc41`, had the same wins, losses, and draws in
+every game, but the engine rejected 132 `AdvancedBot` orders as "not player
+ant": the bot kept reissuing the standing order of an ant that had died. With
+the fix no order was rejected. Turn counts, two `AdvancedBot` scores, and the
+growth and survival counts above changed in some games.
+
 What it establishes: on this exact revision, matrix, and rule set,
 `InfluenceBot` scored at least as high as `AdvancedBot` in every game, from
-both seats. It also had no rejected orders, and its growth, coverage, and
-survival counts were higher.
+both seats. Neither policy had an order rejected, and `InfluenceBot`'s growth,
+coverage, and survival counts were higher.
 
 What it does not establish:
 
