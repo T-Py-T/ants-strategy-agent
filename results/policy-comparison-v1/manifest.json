@@ -1,0 +1,42 @@
+{
+  "artifacts": [
+    {
+      "bytes": 140190,
+      "path": "comparison-raw.json",
+      "sha256": "e3a61ef29b8dc66416cab03c34bf5d807896deb158ee75146fd280cc5d2c3c92"
+    },
+    {
+      "bytes": 132816,
+      "path": "deterministic-result.json",
+      "sha256": "ef3f6708ebd3c9255b90dab1a43044a1d72ffefd34d01f0e119c2d7e839f9f6c"
+    },
+    {
+      "bytes": 4408,
+      "path": "comparison-summary.md",
+      "sha256": "4121d72c7aa1a23dcf6b27a00553bab2bb255ac8e05114d20c34d66ad2374392"
+    },
+    {
+      "bytes": 381,
+      "path": "environment.json",
+      "sha256": "2dca9a91a34e1d832114c0d652b1074eaefd483402f6021f632185c4a0cc5454"
+    },
+    {
+      "bytes": 1683,
+      "path": "README.md",
+      "sha256": "f4c6dbfa2724252e9865cbed8996215f9f6e6bc9fa7ab8aa89f85f5c0c687888"
+    },
+    {
+      "bytes": 44301,
+      "path": "replay/representative.replay",
+      "sha256": "a1bba7d9a357af49545449e42c114298a637b24fe1ee1c01a6d45bba04f43fc6"
+    }
+  ],
+  "benchmark_id": "policy-comparison-v1",
+  "benchmark_spec": {
+    "bytes": 4423,
+    "path": "benchmarks/policy-comparison-v1.json",
+    "sha256": "8c36ff57c81c6ff5d0d12f9b7e0f0ae1d2fa92f90f0e75f2d799dcb3877e8139"
+  },
+  "code_sha": "31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9",
+  "schema_version": 1
+}

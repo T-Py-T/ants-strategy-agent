@@ -1,0 +1,14 @@
+{
+  "architecture": "arm64",
+  "benchmark_id": "policy-comparison-v1",
+  "code_sha": "31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9",
+  "cpu_count": 16,
+  "credentials_required": false,
+  "external_service_required": false,
+  "network_required": false,
+  "platform": "macOS 27.3.1",
+  "python": "3.13.14",
+  "python_implementation": "CPython",
+  "schema_version": 1,
+  "uv": "0.14.0"
+}
