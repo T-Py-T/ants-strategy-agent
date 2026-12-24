@@ -1,3 +1,5 @@
+# Every hook is a local hook: nothing is downloaded when hooks run, so the gate
+# works offline once `uv sync --all-extras` has built the environment.
 repos:
   - repo: local
     hooks:
@@ -6,6 +8,49 @@ repos:
         entry: git diff --cached --check
         language: system
         pass_filenames: false
+      - id: merge-conflict-markers
+        name: merge conflict markers
+        language: pygrep
+        entry: '^(<<<<<<<|=======|>>>>>>>)( |$)'
+        types: [text]
+      # devcontainer.json is JSONC, so whole-line // comments are dropped
+      # before parsing JSON.
+      - id: structured-file-syntax
+        name: JSON, TOML and YAML syntax
+        language: system
+        types_or: [json, toml, yaml]
+        entry: |
+          uv run --all-extras python -c "
+          import json, sys, tomllib, yaml
+          failed = 0
+          for path in sys.argv[1:]:
+              try:
+                  with open(path, 'rb') as handle:
+                      data = handle.read()
+                  if path.endswith('.toml'):
+                      tomllib.loads(data.decode('utf-8'))
+                  elif path.endswith('.json'):
+                      lines = data.decode('utf-8').splitlines()
+                      json.loads('\n'.join(l for l in lines if not l.lstrip().startswith('//')))
+                  else:
+                      list(yaml.safe_load_all(data))
+              except Exception as error:
+                  print(f'{path}: {error}')
+                  failed = 1
+          sys.exit(failed)
+          "
+      - id: large-files
+        name: files over 5 MiB
+        language: system
+        entry: |
+          uv run --all-extras python -c "
+          import os, sys
+          limit = 5 * 1024 * 1024
+          large = [path for path in sys.argv[1:] if os.path.getsize(path) > limit]
+          for path in large:
+              print(f'{path}: {os.path.getsize(path)} bytes is over 5 MiB')
+          sys.exit(1 if large else 0)
+          "
       - id: pytest
         name: pytest
         entry: uv run --all-extras pytest -q
