@@ -53,10 +53,13 @@ if str(REPO_ROOT) not in sys.path:
 SCHEMA_VERSION = 1
 REPOSITORY = "T-Py-T/ants-strategy-agent"
 DEFAULT_BENCHMARK_ID = "policy-comparison-v1"
+# The 138-column multi-hill maze is left out of the default matrix: its
+# 300-turn games took 30 to 60 seconds each, four times the other maps, and
+# heavier turns sit closer to the wall-clock turn limit that decides timeouts.
 DEFAULT_MAPS = (
     "maps/maze/maze_02p_01.map",
+    "maps/maze/maze_02p_02.map",
     "maps/random_walk/random_walk_02p_01.map",
-    "maps/multi_hill_maze/maze_02p_01.map",
 )
 DEFAULT_SEEDS = (42, 101, 202)
 DEFAULT_TURNS = 300
@@ -98,6 +101,7 @@ ENVIRONMENT_NAME = "environment.json"
 README_NAME = "README.md"
 MANIFEST_NAME = "manifest.json"
 REPLAY_DIR = "replay"
+REPRESENTATIVE_REPLAY = "representative.replay"
 
 
 @dataclass(frozen=True)
@@ -830,12 +834,6 @@ def write_json(path: Path, payload: Any) -> None:
     path.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
 
 
-def replay_name(map_path: Path, seed: int, seating: Sequence[Policy]) -> str:
-    return "{0}-{1}-seed{2}-{3}-first.replay".format(
-        map_path.parent.name, map_path.stem, seed, seating[0].name
-    )
-
-
 def reproduce_command(args: argparse.Namespace, maps: Sequence[Path]) -> str:
     parts = [
         "uv run python scripts/compare_policies.py",
@@ -911,7 +909,7 @@ def build_spec(
             "6_provenance": "this spec plus a manifest hashing every packet file",
         },
         "representative_replay": {
-            "path": "{0}/{1}".format(REPLAY_DIR, replay_name(maps[0], args.seed_list[0], first)),
+            "path": "{0}/{1}".format(REPLAY_DIR, REPRESENTATIVE_REPLAY),
             "map": display_path(maps[0]),
             "seed": args.seed_list[0],
             "seating": [p.name for p in first],
@@ -1118,8 +1116,12 @@ def render_readme(spec: Dict[str, Any], agg: Dict[str, Any], spec_link: str) -> 
             "byte for byte when reproducing.".format(DETERMINISTIC_NAME),
             "- [`{0}`]({0}) summarizes outcomes, reliability, growth, coverage, and "
             "survival.".format(SUMMARY_NAME),
-            "- [`{0}`]({0}) is one representative game's replay.".format(
-                spec["representative_replay"]["path"]
+            "- [`{0}`]({0}) is the replay of the first game: `{1}`, seed {2}, "
+            "{3} as player_0.".format(
+                spec["representative_replay"]["path"],
+                spec["representative_replay"]["map"],
+                spec["representative_replay"]["seed"],
+                spec["representative_replay"]["seating"][0],
             ),
             "- [`{0}`]({0}) records the toolchain without hostname or local paths.".format(
                 ENVIRONMENT_NAME
@@ -1228,6 +1230,7 @@ def run_comparison(args: argparse.Namespace) -> Tuple[Dict[str, Any], List[str]]
 
     games = []
     replay_file = results_dir / spec["representative_replay"]["path"]
+    representative = (maps[0], args.seed_list[0], seatings()[0])
     total = spec["games"]
     for map_path in maps:
         for seed in args.seed_list:
@@ -1246,7 +1249,7 @@ def run_comparison(args: argparse.Namespace) -> Tuple[Dict[str, Any], List[str]]
                     turn_limit=args.turns,
                 )
                 games.append(record)
-                if results_dir / REPLAY_DIR / replay_name(map_path, seed, seating) == replay_file:
+                if (map_path, seed, seating) == representative:
                     replay = {k: v for k, v in result.items() if k != "errors"}
                     replay["playernames"] = [p.name for p in seating]
                     write_json(replay_file, replay)

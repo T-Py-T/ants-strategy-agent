@@ -400,6 +400,8 @@ def test_end_to_end_mini_comparison_writes_a_verifiable_packet(cp, tmp_path):
     deterministic = json.loads((packet / "deterministic-result.json").read_text())
     assert deterministic == cp.deterministic_projection(raw)
 
+    # Issue #120 names the packet's replay file replay/representative.replay.
+    assert spec["representative_replay"]["path"] == "replay/representative.replay"
     replay = json.loads((packet / spec["representative_replay"]["path"]).read_text())
     assert replay["replaydata"]["engine_seed"] == 42
     assert replay["playernames"] == ["AdvancedBot", "InfluenceBot"]
