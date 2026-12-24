@@ -9,7 +9,7 @@
       "errors": 0,
       "win_rate": 0.0,
       "avg_turns": 175.0,
-      "avg_time": 2.4242851875005726,
+      "avg_time": 2.4152447705009763,
       "avg_our_score": 1.0
     },
     "games": [
@@ -18,7 +18,7 @@
         "turns": 150,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.1002625830005854,
+        "duration_s": 2.094140500001231,
         "engine_seed": 670488,
         "player_seed": 116740,
         "players": [
@@ -43,7 +43,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.74830779200056,
+        "duration_s": 2.7363490410007216,
         "engine_seed": 26226,
         "player_seed": 777573,
         "players": [
@@ -75,7 +75,7 @@
       "errors": 0,
       "win_rate": 0.0,
       "avg_turns": 175.0,
-      "avg_time": 2.4255459159994643,
+      "avg_time": 2.391540291000638,
       "avg_our_score": 1.0
     },
     "games": [
@@ -84,7 +84,7 @@
         "turns": 150,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.126479415999711,
+        "duration_s": 2.060449915999925,
         "engine_seed": 288390,
         "player_seed": 256788,
         "players": [
@@ -109,7 +109,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.7246124159992178,
+        "duration_s": 2.7226306660013506,
         "engine_seed": 234054,
         "player_seed": 146317,
         "players": [
@@ -141,7 +141,7 @@
       "errors": 0,
       "win_rate": 0.0,
       "avg_turns": 175.0,
-      "avg_time": 2.397242083000492,
+      "avg_time": 2.4044325625000056,
       "avg_our_score": 1.0
     },
     "games": [
@@ -150,7 +150,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.7236705830000574,
+        "duration_s": 2.726586167000278,
         "engine_seed": 772247,
         "player_seed": 107474,
         "players": [
@@ -175,7 +175,7 @@
         "turns": 150,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.070813583000927,
+        "duration_s": 2.0822789579997334,
         "engine_seed": 709571,
         "player_seed": 776647,
         "players": [
@@ -207,7 +207,7 @@
       "errors": 0,
       "win_rate": 0.0,
       "avg_turns": 200.0,
-      "avg_time": 2.764061999500882,
+      "avg_time": 2.774818666500323,
       "avg_our_score": 1.0
     },
     "games": [
@@ -216,7 +216,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.7521747080008936,
+        "duration_s": 2.790337124999496,
         "engine_seed": 935519,
         "player_seed": 571859,
         "players": [
@@ -241,7 +241,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.7759492910008703,
+        "duration_s": 2.75930020800115,
         "engine_seed": 91162,
         "player_seed": 619177,
         "players": [
@@ -273,7 +273,7 @@
       "errors": 0,
       "win_rate": 0.0,
       "avg_turns": 200.0,
-      "avg_time": 2.712341103999279,
+      "avg_time": 2.726909500000147,
       "avg_our_score": 1.0
     },
     "games": [
@@ -282,7 +282,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.7163332079999236,
+        "duration_s": 2.7268927920013084,
         "engine_seed": 442418,
         "player_seed": 33327,
         "players": [
@@ -307,7 +307,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.708348999998634,
+        "duration_s": 2.7269262079989858,
         "engine_seed": 31245,
         "player_seed": 98247,
         "players": [
@@ -339,7 +339,7 @@
       "errors": 0,
       "win_rate": 0.0,
       "avg_turns": 200.0,
-      "avg_time": 2.7045575629999803,
+      "avg_time": 2.73017287499988,
       "avg_our_score": 1.0
     },
     "games": [
@@ -348,7 +348,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.711589541999274,
+        "duration_s": 2.721065957999599,
         "engine_seed": 229259,
         "player_seed": 243963,
         "players": [
@@ -373,7 +373,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1)",
         "outcome": "DRAW",
-        "duration_s": 2.6975255840006866,
+        "duration_s": 2.7392797920001613,
         "engine_seed": 529904,
         "player_seed": 631263,
         "players": [
@@ -405,7 +405,7 @@
       "errors": 0,
       "win_rate": 0.0,
       "avg_turns": 195.5,
-      "avg_time": 2.8980255204996865,
+      "avg_time": 2.870995041500464,
       "avg_our_score": 1.0
     },
     "games": [
@@ -414,7 +414,7 @@
         "turns": 191,
         "winner": "tie(player_0,player_1,player_2,player_3)",
         "outcome": "DRAW",
-        "duration_s": 2.645447499999136,
+        "duration_s": 2.6724222079992614,
         "engine_seed": 27825,
         "player_seed": 588509,
         "players": [
@@ -453,7 +453,7 @@
         "turns": 200,
         "winner": "tie(player_0,player_1,player_2,player_3)",
         "outcome": "DRAW",
-        "duration_s": 3.150603541000237,
+        "duration_s": 3.069567875001667,
         "engine_seed": 208497,
         "player_seed": 750801,
         "players": [

@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
   "benchmark_id": "current-evidence-v1",
-  "code_sha": "31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9",
+  "code_sha": "d2b621ce1dabfc45aaca04cff9b3dc57934a6375",
   "generated_at": "2026-12-24",
   "artifacts": [
     {
       "path": "benchmarks/current-evidence-v1.json",
       "bytes": 4000,
-      "sha256": "cadc7c8b074a3072d2b3175bd0b4e85312349034d1557d12e68de8473873e5bb"
+      "sha256": "466b0442403d853a00f9e499f4aa044546dd86df8bd9e6b1ff8f0145edf489ae"
     },
     {
       "path": "results/current-evidence-v1/README.md",
-      "bytes": 3458,
-      "sha256": "4c5280d51ddf70f4b0395a13187d3222f566251260720e2edbd97c5b5c1fda5a"
+      "bytes": 3363,
+      "sha256": "86cc410fa63e714bde79d611e9908d35435bf4f73355747286503c411a9028b9"
     },
     {
       "path": "results/current-evidence-v1/environment.json",
       "bytes": 517,
-      "sha256": "42092814745e025e02bbe1a48389d7d676085cd9b02414d218c37ee685d04a94"
+      "sha256": "1d7e757d8dd654de9a011907cf48e8947a946b354c4fcc6b1a172190d24f6ba4"
     },
     {
       "path": "results/current-evidence-v1/benchmark-raw.json",
-      "bytes": 10914,
-      "sha256": "5c7b1e149bf8bb9460078a545f86e0a1079fe22be78ce779f392e6d5ad1477bc"
+      "bytes": 10911,
+      "sha256": "286d6ceb2b911b4a4ab12076b2e5f6a32f331be65d2d190c1ab0c86bf7392e5e"
     },
     {
       "path": "results/current-evidence-v1/deterministic-result.json",

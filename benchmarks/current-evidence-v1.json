@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark_id": "current-evidence-v1",
   "repository": "T-Py-T/ants-strategy-agent",
-  "code_sha": "31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9",
+  "code_sha": "d2b621ce1dabfc45aaca04cff9b3dc57934a6375",
   "command": "uv run python scripts/benchmark.py --quick --seed 42 --log-dir <TMP>/logs --output-dir <TMP>/summary",
   "runner_sha256": "4f2163657703e7ddb2bc10fcef40845c9a251895c7e96d3eb0180e9026ed6da6",
   "master_seed": 42,
@@ -22,7 +22,7 @@
   ],
   "bot_under_test": {
     "path": "src/bots/bot.py",
-    "sha256": "4dc8e416ac869cd79ae6a541428db450fef840a5fdf64c92ea8346f38e1d20e9"
+    "sha256": "c4ae0375670431f337641fe7e66109f90314f0c2d0879b9f4b436623a14e4465"
   },
   "opponents": [
     {"name": "RandomBot", "path": "src/sample_bots/python/RandomBot.py", "sha256": "3ca8c21cfb6aa7c4db126a7524a1b8fdb0296dc0506705b23023798e670f33c9"},

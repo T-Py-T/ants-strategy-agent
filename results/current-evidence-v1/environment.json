@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark_id": "current-evidence-v1",
   "repository": "T-Py-T/ants-strategy-agent",
-  "code_sha": "31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9",
+  "code_sha": "d2b621ce1dabfc45aaca04cff9b3dc57934a6375",
   "captured_at": "2026-12-24",
   "platform": "macOS 27.3.1",
   "architecture": "arm64",

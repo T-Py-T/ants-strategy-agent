@@ -1,20 +1,18 @@
 # Current-SHA deterministic evidence packet
 
 This packet records the exact `current-evidence-v1` workload executed against
-commit `31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9`.
+commit `d2b621ce1dabfc45aaca04cff9b3dc57934a6375`.
 
 ## Why this packet was refreshed
 
-The previous packet recorded commit `69bc75d6`, which shares no history with
-the current `main` branch, so its code revision could no longer be checked out
-from `main` ([issue #117](https://github.com/T-Py-T/ants-strategy-agent/issues/117)).
-Since then `scripts/benchmark.py` changed: it builds each bot command with
-`shlex.join`, so an interpreter or checkout path that contains spaces stays one
-word. That fix changed the runner hash pinned in the frozen spec.
+`src/bots/bot.py`, the bot under test, changed: AdvancedBot no longer reissues
+the standing order of an ant that died, which the engine had rejected as "not
+player ant". That fix changed the bot hash pinned in the frozen spec.
 
-The workload itself is unchanged: the same maps, bot under test, opponents,
-master seed, games per matchup, and turn cap. Their SHA-256 hashes in the spec
-are unchanged; only `code_sha` and `runner_sha256` were updated.
+The workload itself is unchanged: the same maps, opponents, runner, master
+seed, games per matchup, and turn cap, with the same SHA-256 hashes in the
+spec. Only `code_sha` and the bot under test's hash were updated. The previous
+refresh, at commit `31e1bc41`, followed `main` drift and a runner path fix.
 
 ## Result
 
@@ -24,8 +22,9 @@ that the agent is generally strong or weak. The workload uses one master seed,
 two games per matchup, a 200-turn cap, and fixed local opponents.
 
 Two consecutive runs at this commit produced the same deterministic result.
-It is also identical to the one retained from the previous packet, and the
-final four-player game replays the same game, so
+It is also identical to the one retained from the previous packet, so the bot
+fix changed no recorded result in this workload. The final four-player game
+replays the same game, so
 [`replay/four-player-final.replay`](replay/four-player-final.replay) is kept
 unchanged.
 
@@ -41,7 +40,7 @@ unchanged.
 
 ## Reproduce
 
-From commit `31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9`:
+From commit `d2b621ce1dabfc45aaca04cff9b3dc57934a6375`:
 
 ```bash
 uv sync --all-extras
