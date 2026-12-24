@@ -201,6 +201,18 @@ def test_ci_local_is_executable() -> None:
     assert os.access(CI_LOCAL, os.X_OK)
 
 
+def test_every_shell_script_in_scripts_is_executable() -> None:
+    """Makefile and contributor docs invoke ``./scripts/*.sh`` directly."""
+
+    scripts_dir = REPO_ROOT / "scripts"
+    shell_scripts = sorted(scripts_dir.glob("*.sh"))
+    assert shell_scripts, "expected shell scripts under scripts/"
+    non_executable = [
+        path.name for path in shell_scripts if not os.access(path, os.X_OK)
+    ]
+    assert not non_executable, f"scripts missing executable bit: {non_executable}"
+
+
 def test_ci_local_defaults_run_precommit_and_unit_tests_once() -> None:
     result = _ci_local({}, "-k", "not slow")
     assert result.returncode == 0, result.stderr
