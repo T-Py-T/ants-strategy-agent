@@ -10,9 +10,11 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import sys
 from pathlib import Path
 
 import matplotlib
+import matplotlib.pyplot as plt
 import pytest
 
 # Use a non-interactive matplotlib backend so plotting never opens a window.
@@ -211,6 +213,59 @@ class TestAntsAIAnalyzerAnalysis:
         analyzer.plot_performance(save_plots=True)
         assert (tmp_path / "performance_analysis.png").exists()
 
+    def test_plot_performance_closes_figure_and_skips_show_on_agg(
+        self,
+        analyzer_module,
+        synthetic_results: Path,
+        tmp_path: Path,
+        monkeypatch: pytest.MonkeyPatch,
+    ) -> None:
+        """Figures were never closed, so each call kept one in memory, and
+        ``plt.show()`` ran even on the windowless Agg backend."""
+        show_calls = []
+        monkeypatch.setattr(plt, "show", lambda *a, **k: show_calls.append(a))
+        open_before = set(plt.get_fignums())
+        analyzer = analyzer_module.AntsAIAnalyzer(str(synthetic_results))
+
+        analyzer.plot_performance(output_path=str(tmp_path / "plot.png"))
+
+        assert (tmp_path / "plot.png").exists()
+        assert set(plt.get_fignums()) == open_before
+        assert show_calls == []
+
+    def test_output_dir_holds_report_and_plot(
+        self,
+        analyzer_module,
+        synthetic_results: Path,
+        tmp_path: Path,
+        monkeypatch: pytest.MonkeyPatch,
+    ) -> None:
+        """``--output-dir`` sends the exported report and the plot there
+        instead of the current directory."""
+        workdir = tmp_path / "cwd"
+        workdir.mkdir()
+        monkeypatch.chdir(workdir)
+        output_dir = tmp_path / "analysis out"
+        monkeypatch.setattr(
+            sys,
+            "argv",
+            [
+                "analyze_results.py",
+                "--file", str(synthetic_results),
+                "--export",
+                "--plot",
+                "--output-dir", str(output_dir),
+            ],
+        )
+
+        analyzer_module.main()
+
+        assert sorted(p.name for p in output_dir.iterdir()) == [
+            "detailed_analysis_report.json",
+            "performance_analysis.png",
+        ]
+        assert list(workdir.iterdir()) == []
+
 
 class TestAgainstBundledStats:
     def test_real_parallel_statistics_loads(self, analyzer_module) -> None:
@@ -222,3 +277,26 @@ class TestAgainstBundledStats:
         assert len(analyzer.df) >= 1
         # Should not crash even though game_data is empty.
         analyzer.full_analysis()
+
+    def test_confidence_bounds_for_unbeaten_and_winless_rows(
+        self, analyzer_module, capsys
+    ) -> None:
+        """The bundled stats hold a 20-0 row and 0-win rows, whose interval
+        bounds once printed as ``nan``. Clopper-Pearson at 95% with n=20:
+        all wins gives lower 0.025 ** (1/20) = 0.832, no wins gives upper
+        1 - 0.025 ** (1/20) = 0.168."""
+        analyzer = analyzer_module.AntsAIAnalyzer(
+            str(REPO_ROOT / "parallel_statistics.json")
+        )
+
+        analyzer.statistical_significance()
+
+        out = capsys.readouterr().out
+        assert "nan" not in out
+        sections = {
+            block.split(":\n", 1)[0].strip(): block
+            for block in out.split("\n\n")
+            if block.startswith("vs ")
+        }
+        assert "95% CI: [0.832, 1.000]" in sections["vs RandomBot"]
+        assert "95% CI: [0.000, 0.168]" in sections["vs HunterBot"]

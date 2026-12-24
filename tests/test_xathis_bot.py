@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import importlib
 import importlib.util
+import shlex
 import sys
 from pathlib import Path
 
@@ -275,8 +276,8 @@ def test_xathis_bot_runs_short_game(tmp_path: Path) -> None:
         "--log_dir", str(tmp_path),
         "--turns", "30",
         "--map_file", str(REPO_ROOT / "maps" / "maze" / "maze_02p_01.map"),
-        "{0} {1}".format(sys.executable, SRC_BOTS / "xathis_bot.py"),
-        "{0} {1}".format(sys.executable, REPO_ROOT / "src" / "sample_bots" / "python" / "HoldBot.py"),
+        shlex.join([sys.executable, str(SRC_BOTS / "xathis_bot.py")]),
+        shlex.join([sys.executable, str(REPO_ROOT / "src" / "sample_bots" / "python" / "HoldBot.py")]),
         "--nolaunch",
     ]
     proc = subprocess.run(

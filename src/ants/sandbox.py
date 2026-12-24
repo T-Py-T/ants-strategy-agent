@@ -36,6 +36,18 @@ class SandboxError(Exception):
     pass
 
 
+def _split_shell_command(shell_command):
+    """Split a command line into arguments with POSIX shell rules.
+
+    Windows paths use backslashes, which shell rules read as escapes, so they
+    become forward slashes there first. Elsewhere a backslash is a shell escape
+    or part of a file name and must reach shlex untouched.
+    """
+    if os.name == "nt":
+        shell_command = shell_command.replace("\\", "/")
+    return shlex.split(shell_command)
+
+
 def _guard_monitor(jail):
     guard_out = jail.command_process.stdout
     while True:
@@ -201,7 +213,7 @@ class Jail(object):
         if self.is_alive:
             raise SandboxError("Tried to run command with one in progress.")
         shell_command = self.chroot_cmd + shell_command
-        shell_command = shlex.split(shell_command.replace("\\", "/"))
+        shell_command = _split_shell_command(shell_command)
         try:
             self.command_process = subprocess.Popen(
                 shell_command, stdin=subprocess.PIPE, stdout=subprocess.PIPE
@@ -393,7 +405,7 @@ class House:
             raise SandboxError("Tried to run command with one in progress.")
         working_directory = self.working_directory
         self.child_queue = Queue()
-        shell_command = shlex.split(shell_command.replace("\\", "/"))
+        shell_command = _split_shell_command(shell_command)
         try:
             self.command_process = subprocess.Popen(
                 shell_command,

@@ -9,17 +9,16 @@ import json
 def generate(data, generated_path):
     path = os.path.dirname(__file__)
     template_path = os.path.join(path, 'replay.html.template')
-    template = open(template_path, 'r')
-    content = template.read()
-    template.close()
+    with open(template_path, 'r') as template:
+        content = template.read()
 
+    # The page loads its scripts and images relative to itself, so it needs
+    # the visualizer folder's path as seen from the page's own folder.
     path1 = os.path.realpath(__file__)
     path2 = os.path.realpath(generated_path)
-    common = os.path.commonprefix((path1, path2))
-    path1 = path1[len(common):]
-    path2 = path2[len(common):]
-    mod_path = '/'.join(['..'] * (path2.count(os.sep)) + [os.path.split(path1)[0].replace('\\', '/')])
-    if len(mod_path) > 0 and mod_path[-1] != '/':
+    mod_path = os.path.relpath(os.path.dirname(path1), os.path.dirname(path2))
+    mod_path = mod_path.replace('\\', '/')
+    if mod_path and not mod_path.endswith('/'):
         mod_path += '/'
 
     quote_re = re.compile("'")
@@ -37,9 +36,8 @@ def generate(data, generated_path):
     content = path_re.sub(mod_path, content)
     content = insert_re.sub(data, content)   
        
-    output = open(generated_path, 'w')
-    output.write(content)
-    output.close()
+    with open(generated_path, 'w') as output:
+        output.write(content)
 
 def launch(filename=None, nolaunch=False, generated_path=None):
     if generated_path == None:

@@ -6,10 +6,19 @@ Loads all game results into memory for fast analysis and validation
 
 import argparse
 import json
+import os
 import sys
 
+import matplotlib
 import matplotlib.pyplot as plt
 import pandas as pd
+from matplotlib.backends import BackendFilter, backend_registry
+
+
+def _backend_is_interactive() -> bool:
+    """Whether the active matplotlib backend can open a window for plt.show()."""
+    non_interactive = backend_registry.list_builtin(BackendFilter.NON_INTERACTIVE)
+    return matplotlib.get_backend().lower() not in non_interactive
 
 
 class AntsAIAnalyzer:
@@ -267,9 +276,18 @@ class AntsAIAnalyzer:
                 # Confidence interval
                 from scipy.stats import beta
 
+                # Clopper-Pearson interval. A beta shape parameter of zero is
+                # undefined (ppf returns nan); the exact bound is 0 for no
+                # wins and 1 for all wins.
                 alpha = 0.05
-                ci_lower = beta.ppf(alpha / 2, wins, total - wins + 1)
-                ci_upper = beta.ppf(1 - alpha / 2, wins + 1, total - wins)
+                if wins == 0:
+                    ci_lower = 0.0
+                else:
+                    ci_lower = beta.ppf(alpha / 2, wins, total - wins + 1)
+                if wins == total:
+                    ci_upper = 1.0
+                else:
+                    ci_upper = beta.ppf(1 - alpha / 2, wins + 1, total - wins)
                 print(f"  95% CI: [{ci_lower:.3f}, {ci_upper:.3f}]")
 
     def export_detailed_report(
@@ -313,8 +331,12 @@ class AntsAIAnalyzer:
 
         print(f"\n💾 Detailed report exported to: {output_file}")
 
-    def plot_performance(self, save_plots: bool = True):
-        """Create performance visualization plots"""
+    def plot_performance(
+        self,
+        save_plots: bool = True,
+        output_path: str = "performance_analysis.png",
+    ):
+        """Create performance visualization plots, saved to ``output_path``"""
         if self.game_data.empty:
             print("❌ No individual game data available for plotting")
             return
@@ -386,13 +408,17 @@ class AntsAIAnalyzer:
         axes[1, 1].legend()
         axes[1, 1].grid(True, alpha=0.3)
 
-        plt.tight_layout()
+        fig.tight_layout()
 
         if save_plots:
-            plt.savefig("performance_analysis.png", dpi=300, bbox_inches="tight")
-            print("📊 Performance plots saved to: performance_analysis.png")
+            fig.savefig(output_path, dpi=300, bbox_inches="tight")
+            print(f"📊 Performance plots saved to: {output_path}")
 
-        plt.show()
+        # A non-interactive backend such as Agg has no window and only warns.
+        if _backend_is_interactive():
+            plt.show()
+        # pyplot keeps every figure alive until it is closed.
+        plt.close(fig)
 
 
 def main():
@@ -425,6 +451,11 @@ def main():
         "--plot", "-p", action="store_true", help="Create performance plots"
     )
     parser.add_argument("--all", "-a", action="store_true", help="Run all analysis")
+    parser.add_argument(
+        "--output-dir",
+        default=".",
+        help="Directory for the exported report and plots (default: current directory)",
+    )
 
     args = parser.parse_args()
 
@@ -439,11 +470,18 @@ def main():
     analyzer.performance_trends()
     analyzer.statistical_significance()
 
+    if args.all or args.export or args.plot:
+        os.makedirs(args.output_dir, exist_ok=True)
+
     if args.all or args.export:
-        analyzer.export_detailed_report()
+        analyzer.export_detailed_report(
+            os.path.join(args.output_dir, "detailed_analysis_report.json")
+        )
 
     if args.all or args.plot:
-        analyzer.plot_performance()
+        analyzer.plot_performance(
+            output_path=os.path.join(args.output_dir, "performance_analysis.png")
+        )
 
 
 if __name__ == "__main__":
