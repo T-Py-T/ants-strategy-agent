@@ -1,13 +1,13 @@
 {
   "aggregate": {
     "cutoff_reasons": {
-      "lone survivor": 6,
-      "rank stabilized": 5,
+      "lone survivor": 7,
+      "rank stabilized": 4,
       "turn limit reached": 7
     },
     "engine_errors": 0,
     "games": 18,
-    "mean_game_length": 254.4444,
+    "mean_game_length": 254.2778,
     "pairs": {
       "results": {
         "InfluenceBot edge": 1,
@@ -73,16 +73,16 @@
           }
         },
         "coverage": {
-          "max_explored_fraction": 0.2715,
-          "mean_explored_fraction": 0.1565,
+          "max_explored_fraction": 0.2666,
+          "mean_explored_fraction": 0.1552,
           "min_explored_fraction": 0.0816
         },
         "growth": {
-          "mean_ant_turns": 1870.0,
-          "mean_final_ants": 3.9444,
-          "mean_food_gathered": 10.6111,
-          "mean_peak_ants": 10.6667,
-          "total_food_gathered": 191
+          "mean_ant_turns": 1863.3333,
+          "mean_final_ants": 4.0556,
+          "mean_food_gathered": 10.6667,
+          "mean_peak_ants": 10.6111,
+          "total_food_gathered": 192
         },
         "overall": {
           "draws": 7,
@@ -96,21 +96,21 @@
         },
         "reliability": {
           "crashed_games": 0,
-          "eliminated_games": 6,
+          "eliminated_games": 7,
           "engine_error_games": 0,
           "ignored_orders": 0,
-          "invalid_orders": 132,
+          "invalid_orders": 0,
           "invalid_status_games": 0,
           "stderr_lines": 0,
           "timeout_games": 0
         },
         "survival": {
           "games_hills_intact": 12,
-          "games_survived": 12,
+          "games_survived": 11,
           "hills_lost": 6,
-          "mean_ant_survival_rate": 0.408,
+          "mean_ant_survival_rate": 0.412,
           "opponent_hills_razed": 0,
-          "total_ants_lost": 137
+          "total_ants_lost": 136
         }
       },
       "InfluenceBot": {
@@ -170,15 +170,15 @@
         },
         "coverage": {
           "max_explored_fraction": 1.0,
-          "mean_explored_fraction": 0.9039,
+          "mean_explored_fraction": 0.904,
           "min_explored_fraction": 0.6252
         },
         "growth": {
-          "mean_ant_turns": 7178.3889,
-          "mean_final_ants": 64.6111,
-          "mean_food_gathered": 117.2222,
-          "mean_peak_ants": 64.9444,
-          "total_food_gathered": 2110
+          "mean_ant_turns": 7157.7222,
+          "mean_final_ants": 65.0556,
+          "mean_food_gathered": 116.7778,
+          "mean_peak_ants": 65.4444,
+          "total_food_gathered": 2102
         },
         "overall": {
           "draws": 7,
@@ -204,20 +204,20 @@
           "games_hills_intact": 18,
           "games_survived": 18,
           "hills_lost": 0,
-          "mean_ant_survival_rate": 0.9397,
+          "mean_ant_survival_rate": 0.9451,
           "opponent_hills_razed": 6,
-          "total_ants_lost": 109
+          "total_ants_lost": 99
         }
       }
     },
     "turn_limit_games": 7
   },
   "benchmark_id": "policy-comparison-v1",
-  "code_sha": "31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9",
+  "code_sha": "d2b621ce1dabfc45aaca04cff9b3dc57934a6375",
   "games": [
     {
       "cutoff": "turn limit reached",
-      "duration_s": 10.316,
+      "duration_s": 10.358,
       "engine_error": null,
       "game_length": 300,
       "land_squares": 3832,
@@ -494,7 +494,7 @@
     },
     {
       "cutoff": "turn limit reached",
-      "duration_s": 9.791,
+      "duration_s": 9.968,
       "engine_error": null,
       "game_length": 300,
       "land_squares": 3832,
@@ -771,7 +771,7 @@
     },
     {
       "cutoff": "turn limit reached",
-      "duration_s": 7.933,
+      "duration_s": 8.0,
       "engine_error": null,
       "game_length": 300,
       "land_squares": 3832,
@@ -1048,7 +1048,7 @@
     },
     {
       "cutoff": "turn limit reached",
-      "duration_s": 8.448,
+      "duration_s": 8.579,
       "engine_error": null,
       "game_length": 300,
       "land_squares": 3832,
@@ -1325,7 +1325,7 @@
     },
     {
       "cutoff": "turn limit reached",
-      "duration_s": 7.615,
+      "duration_s": 7.76,
       "engine_error": null,
       "game_length": 300,
       "land_squares": 3832,
@@ -1602,7 +1602,7 @@
     },
     {
       "cutoff": "turn limit reached",
-      "duration_s": 8.545,
+      "duration_s": 8.823,
       "engine_error": null,
       "game_length": 300,
       "land_squares": 3832,
@@ -1879,9 +1879,9 @@
     },
     {
       "cutoff": "lone survivor",
-      "duration_s": 14.656,
+      "duration_s": 15.4,
       "engine_error": null,
-      "game_length": 261,
+      "game_length": 267,
       "land_squares": 3342,
       "map": "maps/maze/maze_02p_02.map",
       "map_cols": 72,
@@ -1889,15 +1889,15 @@
       "players": [
         {
           "coverage": {
-            "explored_fraction": 0.1264,
-            "explored_squares": 655,
-            "squares_occupied": 94
+            "explored_fraction": 0.1271,
+            "explored_squares": 659,
+            "squares_occupied": 96
           },
           "growth": {
-            "ant_turns": 1809,
-            "ants_spawned": 9,
+            "ant_turns": 1813,
+            "ants_spawned": 10,
             "final_ants": 0,
-            "food_gathered": 8,
+            "food_gathered": 9,
             "hive_final": 0,
             "hive_peak": 1,
             "initial_ants": 1,
@@ -1915,9 +1915,9 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 14,
-            "invalid_turns": 11,
-            "player_turns": 261,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 267,
             "status": "eliminated",
             "stderr_lines": 0,
             "timed_out": false,
@@ -1926,10 +1926,10 @@
           "score": 1,
           "score_diff": -2,
           "seat": "player_0",
-          "stderr_excerpt": "turn  183 bot 0 invalid actions:\no 30 6 n # not player ant\nturn  184 bot 0 invalid actions:\no 29 6 w # not player ant\nturn  185 bot 0 invalid actions:\no 29 5 w # not player ant\nturn  186 bot 0 invalid actions:\no 29 4 w # not player ant\nturn  187 bot 0 invalid actions:\no 29 3 w # not player ant\nturn  255 bot 0 invalid actions:\no 38 6 s # not player ant\nturn  256 bot 0 invalid actions:\no 39 6 s # not player ant\nturn  257 bot 0 invalid actions:\no 40 6 e # not player ant\nturn  259 bot 0 invalid actions:\no 35 \n..\n6 w # not player ant\no 35 7 e # not player ant\nturn  260 bot 0 invalid actions:\no 35 5 w # not player ant\no 35 8 e # not player ant\nturn  261 bot 0 invalid actions:\no 35 4 w # not player ant\no 35 9 e # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
             "ant_survival_rate": 0.0,
-            "ants_lost": 9,
+            "ants_lost": 10,
             "hill_outcome": "intact",
             "hills_lost": 0,
             "hills_owned": 1,
@@ -1986,25 +1986,25 @@
               "turn": 180
             },
             {
-              "ants": 7,
+              "ants": 6,
               "explored_fraction": 0.126,
               "food_gathered": 8,
               "score": 1,
               "turn": 210
             },
             {
-              "ants": 5,
-              "explored_fraction": 0.1264,
+              "ants": 6,
+              "explored_fraction": 0.126,
               "food_gathered": 8,
               "score": 1,
               "turn": 240
             },
             {
               "ants": 0,
-              "explored_fraction": 0.1264,
-              "food_gathered": 8,
+              "explored_fraction": 0.1271,
+              "food_gathered": 9,
               "score": 1,
-              "turn": 261
+              "turn": 267
             }
           ]
         },
@@ -2012,18 +2012,18 @@
           "coverage": {
             "explored_fraction": 1.0,
             "explored_squares": 5184,
-            "squares_occupied": 1860
+            "squares_occupied": 1823
           },
           "growth": {
-            "ant_turns": 11688,
-            "ants_spawned": 96,
-            "final_ants": 87,
-            "food_gathered": 178,
-            "hive_final": 83,
-            "hive_peak": 83,
+            "ant_turns": 12208,
+            "ants_spawned": 97,
+            "final_ants": 89,
+            "food_gathered": 181,
+            "hive_final": 85,
+            "hive_peak": 88,
             "initial_ants": 1,
-            "peak_ants": 88,
-            "peak_ants_turn": 257,
+            "peak_ants": 90,
+            "peak_ants_turn": 266,
             "score_peak": 1
           },
           "opponent_score": 1,
@@ -2038,7 +2038,7 @@
             "invalid": false,
             "invalid_orders": 0,
             "invalid_turns": 0,
-            "player_turns": 261,
+            "player_turns": 267,
             "status": "survived",
             "stderr_lines": 0,
             "timed_out": false,
@@ -2049,8 +2049,8 @@
           "seat": "player_1",
           "stderr_excerpt": "",
           "survival": {
-            "ant_survival_rate": 0.9062,
-            "ants_lost": 9,
+            "ant_survival_rate": 0.9175,
+            "ants_lost": 8,
             "hill_outcome": "intact",
             "hills_lost": 0,
             "hills_owned": 1,
@@ -2107,30 +2107,30 @@
               "turn": 180
             },
             {
-              "ants": 74,
+              "ants": 72,
               "explored_fraction": 1.0,
               "food_gathered": 143,
               "score": 1,
               "turn": 210
             },
             {
-              "ants": 85,
+              "ants": 86,
               "explored_fraction": 1.0,
-              "food_gathered": 161,
+              "food_gathered": 159,
               "score": 1,
               "turn": 240
             },
             {
-              "ants": 87,
+              "ants": 89,
               "explored_fraction": 1.0,
-              "food_gathered": 178,
+              "food_gathered": 181,
               "score": 1,
-              "turn": 261
+              "turn": 267
             }
           ]
         }
       ],
-      "ranking_turn": 261,
+      "ranking_turn": 267,
       "reached_turn_limit": false,
       "seating": [
         "AdvancedBot",
@@ -2138,11 +2138,11 @@
       ],
       "seed": 42,
       "turn_limit": 300,
-      "winning_turn": 261
+      "winning_turn": 267
     },
     {
       "cutoff": "lone survivor",
-      "duration_s": 11.195,
+      "duration_s": 11.388,
       "engine_error": null,
       "game_length": 210,
       "land_squares": 3342,
@@ -2285,8 +2285,8 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 8,
-            "invalid_turns": 8,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
             "player_turns": 210,
             "status": "eliminated",
             "stderr_lines": 0,
@@ -2296,7 +2296,7 @@
           "score": 1,
           "score_diff": -2,
           "seat": "player_1",
-          "stderr_excerpt": "turn  144 bot 1 invalid actions:\no 16 52 s # not player ant\nturn  145 bot 1 invalid actions:\no 17 52 s # not player ant\nturn  146 bot 1 invalid actions:\no 18 52 w # not player ant\nturn  155 bot 1 invalid actions:\no 9 56 e # not player ant\nturn  156 bot 1 invalid actions:\no 9 57 e # not player ant\nturn  157 bot 1 invalid actions:\no 9 58 e # not player ant\nturn  159 bot 1 invalid actions:\no 12 52 e # not player ant\nturn  162 bot 1 invalid actions:\no 12 52 e # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
             "ant_survival_rate": 0.0,
             "ants_lost": 9,
@@ -2377,7 +2377,7 @@
     },
     {
       "cutoff": "turn limit reached",
-      "duration_s": 16.469,
+      "duration_s": 16.959,
       "engine_error": null,
       "game_length": 300,
       "land_squares": 3342,
@@ -2413,8 +2413,8 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 3,
-            "invalid_turns": 3,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
             "player_turns": 300,
             "status": "survived",
             "stderr_lines": 0,
@@ -2424,7 +2424,7 @@
           "score": 1,
           "score_diff": 0,
           "seat": "player_0",
-          "stderr_excerpt": "turn  235 bot 0 invalid actions:\no 37 1 w # not player ant\nturn  236 bot 0 invalid actions:\no 37 0 w # not player ant\nturn  237 bot 0 invalid actions:\no 37 71 w # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
             "ant_survival_rate": 0.7857,
             "ants_lost": 3,
@@ -2654,7 +2654,7 @@
     },
     {
       "cutoff": "lone survivor",
-      "duration_s": 8.761,
+      "duration_s": 8.735,
       "engine_error": null,
       "game_length": 184,
       "land_squares": 3342,
@@ -2797,8 +2797,8 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 1,
-            "invalid_turns": 1,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
             "player_turns": 184,
             "status": "eliminated",
             "stderr_lines": 0,
@@ -2808,7 +2808,7 @@
           "score": 0,
           "score_diff": -3,
           "seat": "player_1",
-          "stderr_excerpt": "turn  162 bot 1 invalid actions:\no 7 55 e # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
             "ant_survival_rate": 0.0,
             "ants_lost": 7,
@@ -2889,7 +2889,7 @@
     },
     {
       "cutoff": "lone survivor",
-      "duration_s": 12.835,
+      "duration_s": 12.611,
       "engine_error": null,
       "game_length": 276,
       "land_squares": 3342,
@@ -2925,8 +2925,8 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 6,
-            "invalid_turns": 6,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
             "player_turns": 276,
             "status": "eliminated",
             "stderr_lines": 0,
@@ -2936,7 +2936,7 @@
           "score": 1,
           "score_diff": -2,
           "seat": "player_0",
-          "stderr_excerpt": "turn  210 bot 0 invalid actions:\no 35 7 n # not player ant\nturn  211 bot 0 invalid actions:\no 34 7 e # not player ant\nturn  212 bot 0 invalid actions:\no 34 8 e # not player ant\nturn  213 bot 0 invalid actions:\no 34 9 e # not player ant\nturn  233 bot 0 invalid actions:\no 34 6 n # not player ant\nturn  234 bot 0 invalid actions:\no 33 6 n # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
             "ant_survival_rate": 0.0,
             "ants_lost": 5,
@@ -3166,9 +3166,9 @@
     },
     {
       "cutoff": "rank stabilized",
-      "duration_s": 10.373,
+      "duration_s": 11.157,
       "engine_error": null,
-      "game_length": 267,
+      "game_length": 273,
       "land_squares": 3342,
       "map": "maps/maze/maze_02p_02.map",
       "map_cols": 72,
@@ -3176,20 +3176,20 @@
       "players": [
         {
           "coverage": {
-            "explored_fraction": 0.9948,
-            "explored_squares": 5157,
-            "squares_occupied": 1600
+            "explored_fraction": 0.9983,
+            "explored_squares": 5175,
+            "squares_occupied": 1648
           },
           "growth": {
-            "ant_turns": 8470,
-            "ants_spawned": 87,
-            "final_ants": 82,
-            "food_gathered": 123,
-            "hive_final": 37,
-            "hive_peak": 37,
+            "ant_turns": 8985,
+            "ants_spawned": 91,
+            "final_ants": 86,
+            "food_gathered": 122,
+            "hive_final": 32,
+            "hive_peak": 35,
             "initial_ants": 1,
-            "peak_ants": 82,
-            "peak_ants_turn": 264,
+            "peak_ants": 86,
+            "peak_ants_turn": 273,
             "score_peak": 3
           },
           "opponent_score": 0,
@@ -3204,7 +3204,7 @@
             "invalid": false,
             "invalid_orders": 0,
             "invalid_turns": 0,
-            "player_turns": 267,
+            "player_turns": 273,
             "status": "survived",
             "stderr_lines": 0,
             "timed_out": false,
@@ -3215,7 +3215,7 @@
           "seat": "player_0",
           "stderr_excerpt": "",
           "survival": {
-            "ant_survival_rate": 0.9425,
+            "ant_survival_rate": 0.9451,
             "ants_lost": 5,
             "hill_outcome": "intact",
             "hills_lost": 0,
@@ -3282,16 +3282,23 @@
             {
               "ants": 73,
               "explored_fraction": 0.9948,
-              "food_gathered": 108,
+              "food_gathered": 107,
               "score": 1,
               "turn": 240
             },
             {
-              "ants": 82,
-              "explored_fraction": 0.9948,
-              "food_gathered": 123,
+              "ants": 84,
+              "explored_fraction": 0.9958,
+              "food_gathered": 120,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 86,
+              "explored_fraction": 0.9983,
+              "food_gathered": 122,
               "score": 3,
-              "turn": 267
+              "turn": 273
             }
           ]
         },
@@ -3302,7 +3309,7 @@
             "squares_occupied": 101
           },
           "growth": {
-            "ant_turns": 1536,
+            "ant_turns": 1547,
             "ants_spawned": 9,
             "final_ants": 1,
             "food_gathered": 9,
@@ -3323,9 +3330,9 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 1,
-            "invalid_turns": 1,
-            "player_turns": 267,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 273,
             "status": "survived",
             "stderr_lines": 0,
             "timed_out": false,
@@ -3334,7 +3341,7 @@
           "score": 0,
           "score_diff": -3,
           "seat": "player_1",
-          "stderr_excerpt": "turn  229 bot 1 invalid actions:\no 10 54 s # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
             "ant_survival_rate": 0.1111,
             "ants_lost": 8,
@@ -3410,14 +3417,21 @@
             {
               "ants": 1,
               "explored_fraction": 0.1397,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 1,
+              "explored_fraction": 0.1397,
               "food_gathered": 9,
               "score": 0,
-              "turn": 267
+              "turn": 273
             }
           ]
         }
       ],
-      "ranking_turn": 267,
+      "ranking_turn": 273,
       "reached_turn_limit": false,
       "seating": [
         "InfluenceBot",
@@ -3425,13 +3439,13 @@
       ],
       "seed": 202,
       "turn_limit": 300,
-      "winning_turn": 267
+      "winning_turn": 273
     },
     {
       "cutoff": "rank stabilized",
-      "duration_s": 8.27,
+      "duration_s": 7.802,
       "engine_error": null,
-      "game_length": 197,
+      "game_length": 193,
       "land_squares": 3092,
       "map": "maps/random_walk/random_walk_02p_01.map",
       "map_cols": 64,
@@ -3439,14 +3453,14 @@
       "players": [
         {
           "coverage": {
-            "explored_fraction": 0.2715,
-            "explored_squares": 1112,
-            "squares_occupied": 246
+            "explored_fraction": 0.2666,
+            "explored_squares": 1092,
+            "squares_occupied": 241
           },
           "growth": {
-            "ant_turns": 2328,
+            "ant_turns": 2318,
             "ants_spawned": 20,
-            "final_ants": 2,
+            "final_ants": 4,
             "food_gathered": 19,
             "hive_final": 0,
             "hive_peak": 1,
@@ -3465,9 +3479,9 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 19,
-            "invalid_turns": 10,
-            "player_turns": 197,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 193,
             "status": "survived",
             "stderr_lines": 0,
             "timed_out": false,
@@ -3476,10 +3490,10 @@
           "score": 0,
           "score_diff": -3,
           "seat": "player_0",
-          "stderr_excerpt": "turn  175 bot 0 invalid actions:\no 20 58 n # not player ant\nturn  176 bot 0 invalid actions:\no 19 58 n # not player ant\nturn  177 bot 0 invalid actions:\no 18 53 w # not player ant\no 18 58 n # not player ant\no 19 57 n # not player ant\nturn  178 bot 0 invalid actions:\no 18 52 w # not player ant\no 17 58 n # not player ant\no 18 57 n # not player ant\nturn  179 bot 0 invalid actions:\no 26 62 e # not player ant\no 18 51 w # not player ant\no 16 58 e # not player ant\no 17 57 e # not player ant\nturn  180 bot 0 inval\n..\nid actions:\no 16 59 e # not player ant\no 17 58 e # not player ant\nturn  181 bot 0 invalid actions:\no 16 60 n # not player ant\no 17 59 e # not player ant\nturn  182 bot 0 invalid actions:\no 17 60 e # not player ant\nturn  183 bot 0 invalid actions:\no 17 61 e # not player ant\nturn  190 bot 0 invalid actions:\no 23 52 w # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
-            "ant_survival_rate": 0.1,
-            "ants_lost": 18,
+            "ant_survival_rate": 0.2,
+            "ants_lost": 16,
             "hill_outcome": "all_razed",
             "hills_lost": 1,
             "hills_owned": 1,
@@ -3530,17 +3544,17 @@
             },
             {
               "ants": 11,
-              "explored_fraction": 0.2568,
+              "explored_fraction": 0.2539,
               "food_gathered": 19,
               "score": 1,
               "turn": 180
             },
             {
-              "ants": 2,
-              "explored_fraction": 0.2715,
+              "ants": 4,
+              "explored_fraction": 0.2666,
               "food_gathered": 19,
               "score": 0,
-              "turn": 197
+              "turn": 193
             }
           ]
         },
@@ -3548,15 +3562,15 @@
           "coverage": {
             "explored_fraction": 1.0,
             "explored_squares": 4096,
-            "squares_occupied": 2014
+            "squares_occupied": 1996
           },
           "growth": {
-            "ant_turns": 9943,
-            "ants_spawned": 108,
+            "ant_turns": 9579,
+            "ants_spawned": 106,
             "final_ants": 94,
-            "food_gathered": 149,
+            "food_gathered": 147,
             "hive_final": 42,
-            "hive_peak": 44,
+            "hive_peak": 42,
             "initial_ants": 1,
             "peak_ants": 95,
             "peak_ants_turn": 179,
@@ -3574,7 +3588,7 @@
             "invalid": false,
             "invalid_orders": 0,
             "invalid_turns": 0,
-            "player_turns": 197,
+            "player_turns": 193,
             "status": "survived",
             "stderr_lines": 0,
             "timed_out": false,
@@ -3585,8 +3599,8 @@
           "seat": "player_1",
           "stderr_excerpt": "",
           "survival": {
-            "ant_survival_rate": 0.8704,
-            "ants_lost": 14,
+            "ant_survival_rate": 0.8868,
+            "ants_lost": 12,
             "hill_outcome": "intact",
             "hills_lost": 0,
             "hills_owned": 1,
@@ -3645,14 +3659,14 @@
             {
               "ants": 94,
               "explored_fraction": 1.0,
-              "food_gathered": 149,
+              "food_gathered": 147,
               "score": 3,
-              "turn": 197
+              "turn": 193
             }
           ]
         }
       ],
-      "ranking_turn": 197,
+      "ranking_turn": 193,
       "reached_turn_limit": false,
       "seating": [
         "AdvancedBot",
@@ -3660,13 +3674,13 @@
       ],
       "seed": 42,
       "turn_limit": 300,
-      "winning_turn": 197
+      "winning_turn": 193
     },
     {
-      "cutoff": "rank stabilized",
-      "duration_s": 10.185,
+      "cutoff": "lone survivor",
+      "duration_s": 9.662,
       "engine_error": null,
-      "game_length": 189,
+      "game_length": 187,
       "land_squares": 3092,
       "map": "maps/random_walk/random_walk_02p_01.map",
       "map_cols": 64,
@@ -3676,21 +3690,21 @@
           "coverage": {
             "explored_fraction": 1.0,
             "explored_squares": 4096,
-            "squares_occupied": 1992
+            "squares_occupied": 1990
           },
           "growth": {
-            "ant_turns": 8579,
-            "ants_spawned": 98,
-            "final_ants": 84,
-            "food_gathered": 145,
+            "ant_turns": 8444,
+            "ants_spawned": 95,
+            "final_ants": 83,
+            "food_gathered": 142,
             "hive_final": 48,
-            "hive_peak": 48,
+            "hive_peak": 49,
             "initial_ants": 1,
-            "peak_ants": 85,
-            "peak_ants_turn": 168,
-            "score_peak": 3
+            "peak_ants": 86,
+            "peak_ants_turn": 179,
+            "score_peak": 1
           },
-          "opponent_score": 0,
+          "opponent_score": 1,
           "outcome": "win",
           "policy": "InfluenceBot",
           "rank": 0,
@@ -3702,23 +3716,23 @@
             "invalid": false,
             "invalid_orders": 0,
             "invalid_turns": 0,
-            "player_turns": 189,
+            "player_turns": 187,
             "status": "survived",
             "stderr_lines": 0,
             "timed_out": false,
             "timeout_events": 0
           },
           "score": 3,
-          "score_diff": 3,
+          "score_diff": 2,
           "seat": "player_0",
           "stderr_excerpt": "",
           "survival": {
-            "ant_survival_rate": 0.8571,
-            "ants_lost": 14,
+            "ant_survival_rate": 0.8737,
+            "ants_lost": 12,
             "hill_outcome": "intact",
             "hills_lost": 0,
             "hills_owned": 1,
-            "opponent_hills_razed": 1
+            "opponent_hills_razed": 0
           },
           "timeline": [
             {
@@ -3764,31 +3778,31 @@
               "turn": 150
             },
             {
-              "ants": 84,
+              "ants": 85,
               "explored_fraction": 1.0,
-              "food_gathered": 136,
+              "food_gathered": 137,
               "score": 1,
               "turn": 180
             },
             {
-              "ants": 84,
+              "ants": 83,
               "explored_fraction": 1.0,
-              "food_gathered": 145,
-              "score": 3,
-              "turn": 189
+              "food_gathered": 142,
+              "score": 1,
+              "turn": 187
             }
           ]
         },
         {
           "coverage": {
-            "explored_fraction": 0.2544,
-            "explored_squares": 1042,
-            "squares_occupied": 226
+            "explored_fraction": 0.2542,
+            "explored_squares": 1041,
+            "squares_occupied": 224
           },
           "growth": {
-            "ant_turns": 2108,
+            "ant_turns": 2078,
             "ants_spawned": 19,
-            "final_ants": 2,
+            "final_ants": 0,
             "food_gathered": 18,
             "hive_final": 0,
             "hive_peak": 1,
@@ -3807,23 +3821,23 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 36,
-            "invalid_turns": 19,
-            "player_turns": 189,
-            "status": "survived",
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 187,
+            "status": "eliminated",
             "stderr_lines": 0,
             "timed_out": false,
             "timeout_events": 0
           },
-          "score": 0,
-          "score_diff": -3,
+          "score": 1,
+          "score_diff": -2,
           "seat": "player_1",
-          "stderr_excerpt": "turn  124 bot 1 invalid actions:\no 61 25 e # not player ant\nturn  164 bot 1 invalid actions:\no 60 24 s # not player ant\nturn  165 bot 1 invalid actions:\no 61 24 w # not player ant\nturn  166 bot 1 invalid actions:\no 61 23 w # not player ant\nturn  167 bot 1 invalid actions:\no 61 24 w # not player ant\no 61 22 w # not player ant\nturn  168 bot 1 invalid actions:\no 61 23 w # not player ant\nturn  170 bot 1 invalid actions:\no 60 25 s # not player ant\nturn  171 bot 1 invalid actions:\no 61 25 s # not player ant\ntur\n..\nnot player ant\nturn  177 bot 1 invalid actions:\no 61 24 w # not player ant\no 62 25 w # not player ant\no 61 22 w # not player ant\nturn  178 bot 1 invalid actions:\no 61 23 w # not player ant\no 61 21 w # not player ant\nturn  181 bot 1 invalid actions:\no 60 23 s # not player ant\nturn  182 bot 1 invalid actions:\no 61 23 w # not player ant\nturn  183 bot 1 invalid actions:\no 61 22 s # not player ant\no 55 24 s # not player ant\nturn  184 bot 1 invalid actions:\no 62 22 w # not player ant\no 56 24 w # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
-            "ant_survival_rate": 0.1053,
-            "ants_lost": 17,
-            "hill_outcome": "all_razed",
-            "hills_lost": 1,
+            "ant_survival_rate": 0.0,
+            "ants_lost": 19,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
             "hills_owned": 1,
             "opponent_hills_razed": 0
           },
@@ -3871,23 +3885,23 @@
               "turn": 150
             },
             {
-              "ants": 6,
-              "explored_fraction": 0.2544,
+              "ants": 4,
+              "explored_fraction": 0.2542,
               "food_gathered": 18,
               "score": 1,
               "turn": 180
             },
             {
-              "ants": 2,
-              "explored_fraction": 0.2544,
+              "ants": 0,
+              "explored_fraction": 0.2542,
               "food_gathered": 18,
-              "score": 0,
-              "turn": 189
+              "score": 1,
+              "turn": 187
             }
           ]
         }
       ],
-      "ranking_turn": 189,
+      "ranking_turn": 187,
       "reached_turn_limit": false,
       "seating": [
         "InfluenceBot",
@@ -3895,13 +3909,13 @@
       ],
       "seed": 42,
       "turn_limit": 300,
-      "winning_turn": 189
+      "winning_turn": 187
     },
     {
       "cutoff": "rank stabilized",
-      "duration_s": 12.228,
+      "duration_s": 11.31,
       "engine_error": null,
-      "game_length": 279,
+      "game_length": 272,
       "land_squares": 3092,
       "map": "maps/random_walk/random_walk_02p_01.map",
       "map_cols": 64,
@@ -3909,15 +3923,15 @@
       "players": [
         {
           "coverage": {
-            "explored_fraction": 0.2659,
-            "explored_squares": 1089,
-            "squares_occupied": 222
+            "explored_fraction": 0.2507,
+            "explored_squares": 1027,
+            "squares_occupied": 219
           },
           "growth": {
-            "ant_turns": 3382,
-            "ants_spawned": 24,
-            "final_ants": 1,
-            "food_gathered": 23,
+            "ant_turns": 3366,
+            "ants_spawned": 25,
+            "final_ants": 3,
+            "food_gathered": 24,
             "hive_final": 0,
             "hive_peak": 1,
             "initial_ants": 1,
@@ -3935,9 +3949,9 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 31,
-            "invalid_turns": 26,
-            "player_turns": 279,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 272,
             "status": "survived",
             "stderr_lines": 0,
             "timed_out": false,
@@ -3946,10 +3960,10 @@
           "score": 0,
           "score_diff": -3,
           "seat": "player_0",
-          "stderr_excerpt": "turn  203 bot 0 invalid actions:\no 18 57 n # not player ant\nturn  204 bot 0 invalid actions:\no 17 57 n # not player ant\nturn  205 bot 0 invalid actions:\no 16 57 n # not player ant\nturn  206 bot 0 invalid actions:\no 15 57 n # not player ant\nturn  207 bot 0 invalid actions:\no 19 54 n # not player ant\nturn  208 bot 0 invalid actions:\no 18 54 n # not player ant\nturn  209 bot 0 invalid actions:\no 17 54 n # not player ant\nturn  210 bot 0 invalid actions:\no 16 54 n # not player ant\nturn  211 bot 0 invalid action\n..\nayer ant\nturn  272 bot 0 invalid actions:\no 14 55 w # not player ant\no 14 58 e # not player ant\nturn  273 bot 0 invalid actions:\no 14 54 w # not player ant\nturn  275 bot 0 invalid actions:\no 20 54 n # not player ant\no 23 56 s # not player ant\nturn  276 bot 0 invalid actions:\no 19 54 n # not player ant\no 24 56 w # not player ant\nturn  277 bot 0 invalid actions:\no 18 54 n # not player ant\nturn  278 bot 0 invalid actions:\no 17 54 n # not player ant\nturn  279 bot 0 invalid actions:\no 16 54 w # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
-            "ant_survival_rate": 0.0417,
-            "ants_lost": 23,
+            "ant_survival_rate": 0.12,
+            "ants_lost": 22,
             "hill_outcome": "all_razed",
             "hills_lost": 1,
             "hills_owned": 1,
@@ -4006,32 +4020,32 @@
               "turn": 180
             },
             {
-              "ants": 16,
+              "ants": 17,
               "explored_fraction": 0.249,
               "food_gathered": 21,
               "score": 1,
               "turn": 210
             },
             {
-              "ants": 15,
-              "explored_fraction": 0.2537,
-              "food_gathered": 22,
+              "ants": 17,
+              "explored_fraction": 0.2502,
+              "food_gathered": 23,
               "score": 1,
               "turn": 240
             },
             {
-              "ants": 7,
-              "explored_fraction": 0.2615,
-              "food_gathered": 23,
+              "ants": 4,
+              "explored_fraction": 0.2507,
+              "food_gathered": 24,
               "score": 1,
               "turn": 270
             },
             {
-              "ants": 1,
-              "explored_fraction": 0.2659,
-              "food_gathered": 23,
+              "ants": 3,
+              "explored_fraction": 0.2507,
+              "food_gathered": 24,
               "score": 0,
-              "turn": 279
+              "turn": 272
             }
           ]
         },
@@ -4039,18 +4053,18 @@
           "coverage": {
             "explored_fraction": 1.0,
             "explored_squares": 4096,
-            "squares_occupied": 2286
+            "squares_occupied": 2190
           },
           "growth": {
-            "ant_turns": 16284,
-            "ants_spawned": 133,
-            "final_ants": 118,
-            "food_gathered": 158,
-            "hive_final": 26,
+            "ant_turns": 15530,
+            "ants_spawned": 132,
+            "final_ants": 117,
+            "food_gathered": 151,
+            "hive_final": 20,
             "hive_peak": 26,
             "initial_ants": 1,
-            "peak_ants": 120,
-            "peak_ants_turn": 263,
+            "peak_ants": 118,
+            "peak_ants_turn": 250,
             "score_peak": 3
           },
           "opponent_score": 0,
@@ -4065,7 +4079,7 @@
             "invalid": false,
             "invalid_orders": 0,
             "invalid_turns": 0,
-            "player_turns": 279,
+            "player_turns": 272,
             "status": "survived",
             "stderr_lines": 0,
             "timed_out": false,
@@ -4076,7 +4090,7 @@
           "seat": "player_1",
           "stderr_excerpt": "",
           "survival": {
-            "ant_survival_rate": 0.8872,
+            "ant_survival_rate": 0.8864,
             "ants_lost": 15,
             "hill_outcome": "intact",
             "hills_lost": 0,
@@ -4134,37 +4148,37 @@
               "turn": 180
             },
             {
-              "ants": 93,
+              "ants": 94,
               "explored_fraction": 1.0,
               "food_gathered": 119,
               "score": 1,
               "turn": 210
             },
             {
-              "ants": 108,
+              "ants": 115,
               "explored_fraction": 1.0,
-              "food_gathered": 128,
+              "food_gathered": 130,
               "score": 1,
               "turn": 240
             },
             {
-              "ants": 120,
+              "ants": 117,
               "explored_fraction": 1.0,
-              "food_gathered": 150,
+              "food_gathered": 149,
               "score": 1,
               "turn": 270
             },
             {
-              "ants": 118,
+              "ants": 117,
               "explored_fraction": 1.0,
-              "food_gathered": 158,
+              "food_gathered": 151,
               "score": 3,
-              "turn": 279
+              "turn": 272
             }
           ]
         }
       ],
-      "ranking_turn": 279,
+      "ranking_turn": 272,
       "reached_turn_limit": false,
       "seating": [
         "AdvancedBot",
@@ -4172,13 +4186,13 @@
       ],
       "seed": 101,
       "turn_limit": 300,
-      "winning_turn": 279
+      "winning_turn": 272
     },
     {
       "cutoff": "lone survivor",
-      "duration_s": 9.445,
+      "duration_s": 9.349,
       "engine_error": null,
-      "game_length": 211,
+      "game_length": 209,
       "land_squares": 3092,
       "map": "maps/random_walk/random_walk_02p_01.map",
       "map_cols": 64,
@@ -4188,21 +4202,21 @@
           "coverage": {
             "explored_fraction": 1.0,
             "explored_squares": 4096,
-            "squares_occupied": 1958
+            "squares_occupied": 1938
           },
           "growth": {
-            "ant_turns": 7887,
-            "ants_spawned": 94,
-            "final_ants": 78,
-            "food_gathered": 121,
-            "hive_final": 28,
-            "hive_peak": 38,
+            "ant_turns": 7733,
+            "ants_spawned": 93,
+            "final_ants": 82,
+            "food_gathered": 123,
+            "hive_final": 31,
+            "hive_peak": 37,
             "initial_ants": 1,
-            "peak_ants": 78,
-            "peak_ants_turn": 211,
-            "score_peak": 1
+            "peak_ants": 82,
+            "peak_ants_turn": 208,
+            "score_peak": 3
           },
-          "opponent_score": 1,
+          "opponent_score": 0,
           "outcome": "win",
           "policy": "InfluenceBot",
           "rank": 0,
@@ -4214,23 +4228,23 @@
             "invalid": false,
             "invalid_orders": 0,
             "invalid_turns": 0,
-            "player_turns": 211,
+            "player_turns": 209,
             "status": "survived",
             "stderr_lines": 0,
             "timed_out": false,
             "timeout_events": 0
           },
           "score": 3,
-          "score_diff": 2,
+          "score_diff": 3,
           "seat": "player_0",
           "stderr_excerpt": "",
           "survival": {
-            "ant_survival_rate": 0.8298,
-            "ants_lost": 16,
+            "ant_survival_rate": 0.8817,
+            "ants_lost": 11,
             "hill_outcome": "intact",
             "hills_lost": 0,
             "hills_owned": 1,
-            "opponent_hills_razed": 0
+            "opponent_hills_razed": 1
           },
           "timeline": [
             {
@@ -4263,57 +4277,50 @@
             },
             {
               "ants": 41,
-              "explored_fraction": 0.9819,
+              "explored_fraction": 0.9807,
               "food_gathered": 64,
               "score": 1,
               "turn": 120
             },
             {
-              "ants": 61,
+              "ants": 59,
               "explored_fraction": 1.0,
-              "food_gathered": 89,
+              "food_gathered": 90,
               "score": 1,
               "turn": 150
             },
             {
-              "ants": 70,
+              "ants": 72,
               "explored_fraction": 1.0,
-              "food_gathered": 106,
+              "food_gathered": 107,
               "score": 1,
               "turn": 180
             },
             {
-              "ants": 77,
+              "ants": 82,
               "explored_fraction": 1.0,
-              "food_gathered": 121,
-              "score": 1,
-              "turn": 210
-            },
-            {
-              "ants": 78,
-              "explored_fraction": 1.0,
-              "food_gathered": 121,
-              "score": 1,
-              "turn": 211
+              "food_gathered": 123,
+              "score": 3,
+              "turn": 209
             }
           ]
         },
         {
           "coverage": {
-            "explored_fraction": 0.2341,
-            "explored_squares": 959,
-            "squares_occupied": 189
+            "explored_fraction": 0.2314,
+            "explored_squares": 948,
+            "squares_occupied": 185
           },
           "growth": {
-            "ant_turns": 2051,
-            "ants_spawned": 19,
+            "ant_turns": 1973,
+            "ants_spawned": 18,
             "final_ants": 0,
-            "food_gathered": 18,
+            "food_gathered": 17,
             "hive_final": 0,
             "hive_peak": 1,
             "initial_ants": 1,
-            "peak_ants": 16,
-            "peak_ants_turn": 173,
+            "peak_ants": 15,
+            "peak_ants_turn": 148,
             "score_peak": 1
           },
           "opponent_score": 3,
@@ -4326,23 +4333,23 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 6,
-            "invalid_turns": 6,
-            "player_turns": 211,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 209,
             "status": "eliminated",
             "stderr_lines": 0,
             "timed_out": false,
             "timeout_events": 0
           },
-          "score": 1,
-          "score_diff": -2,
+          "score": 0,
+          "score_diff": -3,
           "seat": "player_1",
-          "stderr_excerpt": "turn  118 bot 1 invalid actions:\no 49 25 n # not player ant\nturn  119 bot 1 invalid actions:\no 48 25 n # not player ant\nturn  180 bot 1 invalid actions:\no 53 20 w # not player ant\nturn  196 bot 1 invalid actions:\no 55 20 w # not player ant\nturn  201 bot 1 invalid actions:\no 46 27 e # not player ant\nturn  207 bot 1 invalid actions:\no 56 24 w # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
             "ant_survival_rate": 0.0,
-            "ants_lost": 19,
-            "hill_outcome": "intact",
-            "hills_lost": 0,
+            "ants_lost": 18,
+            "hill_outcome": "all_razed",
+            "hills_lost": 1,
             "hills_owned": 1,
             "opponent_hills_razed": 0
           },
@@ -4384,36 +4391,29 @@
             },
             {
               "ants": 15,
-              "explored_fraction": 0.2231,
+              "explored_fraction": 0.2209,
               "food_gathered": 15,
               "score": 1,
               "turn": 150
             },
             {
-              "ants": 14,
-              "explored_fraction": 0.2314,
-              "food_gathered": 18,
+              "ants": 13,
+              "explored_fraction": 0.2278,
+              "food_gathered": 17,
               "score": 1,
               "turn": 180
             },
             {
-              "ants": 1,
-              "explored_fraction": 0.2341,
-              "food_gathered": 18,
-              "score": 1,
-              "turn": 210
-            },
-            {
               "ants": 0,
-              "explored_fraction": 0.2341,
-              "food_gathered": 18,
-              "score": 1,
-              "turn": 211
+              "explored_fraction": 0.2314,
+              "food_gathered": 17,
+              "score": 0,
+              "turn": 209
             }
           ]
         }
       ],
-      "ranking_turn": 211,
+      "ranking_turn": 209,
       "reached_turn_limit": false,
       "seating": [
         "InfluenceBot",
@@ -4421,11 +4421,11 @@
       ],
       "seed": 101,
       "turn_limit": 300,
-      "winning_turn": 211
+      "winning_turn": 209
     },
     {
       "cutoff": "lone survivor",
-      "duration_s": 7.519,
+      "duration_s": 7.55,
       "engine_error": null,
       "game_length": 210,
       "land_squares": 3092,
@@ -4461,8 +4461,8 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 4,
-            "invalid_turns": 4,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
             "player_turns": 210,
             "status": "eliminated",
             "stderr_lines": 0,
@@ -4472,7 +4472,7 @@
           "score": 1,
           "score_diff": -2,
           "seat": "player_0",
-          "stderr_excerpt": "turn  171 bot 0 invalid actions:\no 16 54 n # not player ant\nturn  204 bot 0 invalid actions:\no 25 60 e # not player ant\nturn  205 bot 0 invalid actions:\no 25 61 e # not player ant\nturn  206 bot 0 invalid actions:\no 24 56 w # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
             "ant_survival_rate": 0.0,
             "ants_lost": 11,
@@ -4660,7 +4660,7 @@
     },
     {
       "cutoff": "rank stabilized",
-      "duration_s": 9.671,
+      "duration_s": 9.71,
       "engine_error": null,
       "game_length": 196,
       "land_squares": 3092,
@@ -4672,7 +4672,7 @@
           "coverage": {
             "explored_fraction": 1.0,
             "explored_squares": 4096,
-            "squares_occupied": 1919
+            "squares_occupied": 1914
           },
           "growth": {
             "ant_turns": 7913,
@@ -4782,7 +4782,7 @@
             "squares_occupied": 153
           },
           "growth": {
-            "ant_turns": 1523,
+            "ant_turns": 1522,
             "ants_spawned": 10,
             "final_ants": 2,
             "food_gathered": 9,
@@ -4803,8 +4803,8 @@
             "ignored_orders": 0,
             "ignored_turns": 0,
             "invalid": false,
-            "invalid_orders": 3,
-            "invalid_turns": 3,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
             "player_turns": 196,
             "status": "survived",
             "stderr_lines": 0,
@@ -4814,7 +4814,7 @@
           "score": 0,
           "score_diff": -3,
           "seat": "player_1",
-          "stderr_excerpt": "turn  173 bot 1 invalid actions:\no 60 23 w # not player ant\nturn  174 bot 1 invalid actions:\no 60 22 w # not player ant\nturn  192 bot 1 invalid actions:\no 53 19 w # not player ant\n",
+          "stderr_excerpt": "",
           "survival": {
             "ant_survival_rate": 0.2,
             "ants_lost": 8,
@@ -5068,5 +5068,5 @@
     }
   ],
   "schema_version": 1,
-  "spec_sha256": "8c36ff57c81c6ff5d0d12f9b7e0f0ae1d2fa92f90f0e75f2d799dcb3877e8139"
+  "spec_sha256": "917690ad40a7c2cbe06f41f574e49f119c67e4495cc074453167528bd26e69af"
 }

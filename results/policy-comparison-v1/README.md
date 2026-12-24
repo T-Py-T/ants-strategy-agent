@@ -1,6 +1,6 @@
 # Policy comparison packet: policy-comparison-v1
 
-This packet records a frozen, seat-swapped comparison of AdvancedBot and InfluenceBot at commit `31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9`.
+This packet records a frozen, seat-swapped comparison of AdvancedBot and InfluenceBot at commit `d2b621ce1dabfc45aaca04cff9b3dc57934a6375`.
 
 ## Result
 
@@ -18,7 +18,7 @@ This packet records a frozen, seat-swapped comparison of AdvancedBot and Influen
 
 ## Reproduce
 
-From commit `31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9`:
+From commit `d2b621ce1dabfc45aaca04cff9b3dc57934a6375`:
 
 ```bash
 uv sync --all-extras

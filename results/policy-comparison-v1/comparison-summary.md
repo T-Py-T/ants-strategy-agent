@@ -1,6 +1,6 @@
 # Policy comparison: policy-comparison-v1
 
-AdvancedBot versus InfluenceBot, seat-swapped, at code revision `31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9`.
+AdvancedBot versus InfluenceBot, seat-swapped, at code revision `d2b621ce1dabfc45aaca04cff9b3dc57934a6375`.
 3 maps x 3 seeds x 2 seatings = 18 games, 300-turn cap.
 
 ## Outcomes (dimension 2)
@@ -23,15 +23,15 @@ Seat-swapped pairs: InfluenceBot edge: 1, InfluenceBot sweep: 5, level: 3
 
 | Policy | Engine errors | Crashed | Timeout | Invalid status | Invalid orders | Ignored orders | Stderr lines |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| AdvancedBot | 0 | 0 | 0 | 0 | 132 | 0 | 0 |
+| AdvancedBot | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | InfluenceBot | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Growth, coverage, and survival (dimensions 3 to 5)
 
 | Policy | Mean peak ants | Mean final ants | Mean ant-turns | Mean food | Mean explored | Mean ant survival | Hills lost | Hills razed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| AdvancedBot | 10.6667 | 3.9444 | 1870.0 | 10.6111 | 16% | 41% | 6 | 0 |
-| InfluenceBot | 64.9444 | 64.6111 | 7178.3889 | 117.2222 | 90% | 94% | 0 | 6 |
+| AdvancedBot | 10.6111 | 4.0556 | 1863.3333 | 10.6667 | 16% | 41% | 6 | 0 |
+| InfluenceBot | 65.4444 | 65.0556 | 7157.7222 | 116.7778 | 90% | 95% | 0 | 6 |
 
 ## Games (dimensions 4 and 6)
 
@@ -43,20 +43,20 @@ Seat-swapped pairs: InfluenceBot edge: 1, InfluenceBot sweep: 5, level: 3
 | maps/maze/maze_02p_01.map | 60x96 | 101 | InfluenceBot | AdvancedBot | 300 | turn limit reached | 1-1 | draw |
 | maps/maze/maze_02p_01.map | 60x96 | 202 | AdvancedBot | InfluenceBot | 300 | turn limit reached | 1-1 | draw |
 | maps/maze/maze_02p_01.map | 60x96 | 202 | InfluenceBot | AdvancedBot | 300 | turn limit reached | 1-1 | draw |
-| maps/maze/maze_02p_02.map | 72x72 | 42 | AdvancedBot | InfluenceBot | 261 | lone survivor | 1-3 | loss |
+| maps/maze/maze_02p_02.map | 72x72 | 42 | AdvancedBot | InfluenceBot | 267 | lone survivor | 1-3 | loss |
 | maps/maze/maze_02p_02.map | 72x72 | 42 | InfluenceBot | AdvancedBot | 210 | lone survivor | 3-1 | win |
 | maps/maze/maze_02p_02.map | 72x72 | 101 | AdvancedBot | InfluenceBot | 300 | turn limit reached | 1-1 | draw |
 | maps/maze/maze_02p_02.map | 72x72 | 101 | InfluenceBot | AdvancedBot | 184 | lone survivor | 3-0 | win |
 | maps/maze/maze_02p_02.map | 72x72 | 202 | AdvancedBot | InfluenceBot | 276 | lone survivor | 1-3 | loss |
-| maps/maze/maze_02p_02.map | 72x72 | 202 | InfluenceBot | AdvancedBot | 267 | rank stabilized | 3-0 | win |
-| maps/random_walk/random_walk_02p_01.map | 64x64 | 42 | AdvancedBot | InfluenceBot | 197 | rank stabilized | 0-3 | loss |
-| maps/random_walk/random_walk_02p_01.map | 64x64 | 42 | InfluenceBot | AdvancedBot | 189 | rank stabilized | 3-0 | win |
-| maps/random_walk/random_walk_02p_01.map | 64x64 | 101 | AdvancedBot | InfluenceBot | 279 | rank stabilized | 0-3 | loss |
-| maps/random_walk/random_walk_02p_01.map | 64x64 | 101 | InfluenceBot | AdvancedBot | 211 | lone survivor | 3-1 | win |
+| maps/maze/maze_02p_02.map | 72x72 | 202 | InfluenceBot | AdvancedBot | 273 | rank stabilized | 3-0 | win |
+| maps/random_walk/random_walk_02p_01.map | 64x64 | 42 | AdvancedBot | InfluenceBot | 193 | rank stabilized | 0-3 | loss |
+| maps/random_walk/random_walk_02p_01.map | 64x64 | 42 | InfluenceBot | AdvancedBot | 187 | lone survivor | 3-1 | win |
+| maps/random_walk/random_walk_02p_01.map | 64x64 | 101 | AdvancedBot | InfluenceBot | 272 | rank stabilized | 0-3 | loss |
+| maps/random_walk/random_walk_02p_01.map | 64x64 | 101 | InfluenceBot | AdvancedBot | 209 | lone survivor | 3-0 | win |
 | maps/random_walk/random_walk_02p_01.map | 64x64 | 202 | AdvancedBot | InfluenceBot | 210 | lone survivor | 1-3 | loss |
 | maps/random_walk/random_walk_02p_01.map | 64x64 | 202 | InfluenceBot | AdvancedBot | 196 | rank stabilized | 3-0 | win |
 
-Cutoff reasons: lone survivor: 6, rank stabilized: 5, turn limit reached: 7
+Cutoff reasons: lone survivor: 7, rank stabilized: 4, turn limit reached: 7
 
 ## Limitations
 

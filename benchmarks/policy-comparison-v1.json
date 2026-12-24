@@ -4,7 +4,7 @@
     {
       "name": "AdvancedBot",
       "path": "src/bots/bot.py",
-      "sha256": "4dc8e416ac869cd79ae6a541428db450fef840a5fdf64c92ea8346f38e1d20e9"
+      "sha256": "c4ae0375670431f337641fe7e66109f90314f0c2d0879b9f4b436623a14e4465"
     },
     {
       "name": "InfluenceBot",
@@ -12,7 +12,7 @@
       "sha256": "284ed16dbe0e4f87d52d09c6756dfffb1030d76cd8c48697b6e48118ef18dee3"
     }
   ],
-  "code_sha": "31e1bc41c8210f7ce3bd4478d2ed52e4ed8a72c9",
+  "code_sha": "d2b621ce1dabfc45aaca04cff9b3dc57934a6375",
   "command": "uv run python scripts/compare_policies.py --benchmark-id policy-comparison-v1 --maps maps/maze/maze_02p_01.map maps/maze/maze_02p_02.map maps/random_walk/random_walk_02p_01.map --seeds 42,101,202 --turns 300",
   "game_rules": {
     "attack": "focus",
