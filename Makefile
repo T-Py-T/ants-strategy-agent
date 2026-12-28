@@ -3,7 +3,23 @@
 
 SEED ?= 42
 
-.PHONY: help install install-uv pytest pytest-quick pytest-coverage test test-quick test-full test-against-samples test-against-random test-against-hunter test-against-greedy test-against-lefty test-vs-xathis test-influence test-influence-vs-current test-influence-vs-xathis test-self test-visualize visualize-evidence visualize-latest benchmark benchmark-quick benchmark-xathis benchmark-influence clean docker-build docker-test docker-run stats stats-json stats-parallel
+# Interpreter for the engine, benchmarks, visualizer and pytest: the uv venv
+# when `uv sync` has created it, otherwise python3 from PATH. Recipes quote it.
+# Bot commands keep plain python3 because the engine starts each bot from the
+# bot's own directory, where the relative venv path would not resolve.
+PYTHON_BIN := $(shell test -x .venv/bin/python && echo .venv/bin/python || echo python3)
+
+.PHONY: help install install-uv pytest pytest-quick pytest-coverage \
+	docker-build docker-test docker-run \
+	test test-quick test-full test-self test-vs-lefty test-vs-advanced \
+	test-vs-java test-ultimate test-against-samples test-against-random \
+	test-against-hunter test-against-greedy test-against-lefty test-vs-xathis \
+	test-influence test-influence-vs-current test-influence-vs-xathis \
+	test-probabilistic test-prob-random test-prob-hunter test-prob-greedy \
+	test-prob-lefty test-visualize visualize-evidence visualize-latest \
+	stats stats-json stats-quick stats-full stats-parallel stats-fast \
+	stats-massive install-analysis analyze benchmark benchmark-quick \
+	benchmark-xathis benchmark-influence validate clean
 
 # Default target
 help:
@@ -25,7 +41,7 @@ help:
 	@echo "  test-full        Run full game (1000 turns, 4 players)"
 	@echo "  test-self        Test your bot against itself (4 players)"
 	@echo "  test-against-samples  Test against all sample bots"
-	@echo "  test-probabilistic   Run 10 games per opponent, calculate win rates"
+	@echo "  test-probabilistic   Run PROB_GAMES (default 10) games per opponent"
 	@echo "  test-against-random   Test against RandomBot"
 	@echo "  test-against-hunter   Test against HunterBot"
 	@echo "  test-against-greedy   Test against GreedyBot"
@@ -85,10 +101,7 @@ install-uv:
 		curl -LsSf https://astral.sh/uv/install.sh | sh; \
 	fi
 
-# Resolve which Python to use when invoking pytest. Prefer the uv-managed
-# venv at ./.venv if it exists; otherwise fall back to whatever
-# python3/pytest is on PATH.
-PYTEST_BIN := $(shell test -x .venv/bin/pytest && echo .venv/bin/pytest || echo "python3 -m pytest")
+PYTEST_BIN := "$(PYTHON_BIN)" -m pytest
 
 # Run the full pytest suite (unit tests under tests/).
 pytest:
@@ -115,16 +128,16 @@ docker-build:
 
 # Run tests in a container
 docker-test:
-	$(CONTAINER_ENGINE) run --rm -v $(PWD)/game_logs:/app/game_logs ants-strategy-agent make test
+	$(CONTAINER_ENGINE) run --rm -v "$(PWD)/game_logs:/app/game_logs" ants-strategy-agent make test
 
 # Run interactive container
 docker-run:
-	$(CONTAINER_ENGINE) run -it --rm -v $(PWD):/app -w /app ants-strategy-agent /bin/bash
+	$(CONTAINER_ENGINE) run -it --rm -v "$(PWD):/app" -w /app ants-strategy-agent /bin/bash
 
 # Quick test (30 turns, 2 players)
 test:
 	@echo "Running quick test (30 turns, 2 players)..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--engine_seed $(SEED) \
 		--player_seed $(SEED) \
 		--end_wait=0.25 \
@@ -141,7 +154,7 @@ test-quick: test
 # Full test (1000 turns, 4 players)
 test-full:
 	@echo "Running full test (1000 turns, 4 players)..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -156,7 +169,7 @@ test-full:
 # Test your bot against itself (4 players)
 test-self:
 	@echo "Testing bot against itself (4 players)..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -171,7 +184,7 @@ test-self:
 # Advanced test - vs LeftyBot (wall-following strategy)
 test-vs-lefty:
 	@echo "Testing vs LeftyBot (wall-following strategy)..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -184,7 +197,7 @@ test-vs-lefty:
 # Advanced test - vs multiple advanced bots
 test-vs-advanced:
 	@echo "Testing vs multiple advanced bots..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -200,7 +213,7 @@ test-vs-advanced:
 test-vs-java:
 	@echo "Testing vs Java HunterBot..."
 	cd src/sample_bots/java && make
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -214,7 +227,7 @@ test-vs-java:
 test-ultimate:
 	@echo "Ultimate challenge - vs all advanced bots..."
 	cd src/sample_bots/java && make
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -229,7 +242,7 @@ test-ultimate:
 # Test against RandomBot
 test-against-random:
 	@echo "Testing against RandomBot..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -242,7 +255,7 @@ test-against-random:
 # Test against HunterBot
 test-against-hunter:
 	@echo "Testing against HunterBot..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -255,7 +268,7 @@ test-against-hunter:
 # Test against GreedyBot
 test-against-greedy:
 	@echo "Testing against GreedyBot..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -270,7 +283,7 @@ test-against-greedy:
 # validated as strategically equivalent to it.
 test-vs-xathis:
 	@echo "Testing vs the partial Xathis reimplementation..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--engine_seed $(SEED) \
 		--player_seed $(SEED) \
 		--end_wait=0.25 \
@@ -286,7 +299,7 @@ test-vs-xathis:
 # protocol adapter without changing the default bot.
 test-influence:
 	@echo "Testing recovered InfluenceBot against RandomBot..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--engine_seed $(SEED) \
 		--player_seed $(SEED) \
 		--end_wait=0.25 \
@@ -299,7 +312,7 @@ test-influence:
 
 test-influence-vs-current:
 	@echo "Testing recovered InfluenceBot against the current AdvancedBot..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--engine_seed $(SEED) \
 		--player_seed $(SEED) \
 		--end_wait=0.25 \
@@ -312,7 +325,7 @@ test-influence-vs-current:
 
 test-influence-vs-xathis:
 	@echo "Testing recovered InfluenceBot against partial Xathis..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--engine_seed $(SEED) \
 		--player_seed $(SEED) \
 		--end_wait=0.25 \
@@ -326,7 +339,7 @@ test-influence-vs-xathis:
 # Test against LeftyBot
 test-against-lefty:
 	@echo "Testing against LeftyBot..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		--player_seed 42 \
 		--end_wait=0.25 \
 		--verbose \
@@ -346,7 +359,7 @@ test-against-samples:
 
 # Probabilistic testing - run multiple games and calculate success rates
 test-probabilistic:
-	@echo "Running probabilistic testing (10 games per opponent)..."
+	@echo "Running probabilistic testing ($(PROB_GAMES) games per opponent)..."
 	@echo "=================================================="
 	@$(MAKE) test-prob-random 2>/dev/null
 	@$(MAKE) test-prob-hunter 2>/dev/null
@@ -355,146 +368,65 @@ test-probabilistic:
 	@echo "=================================================="
 	@echo "Probabilistic testing complete!"
 
-# Probabilistic test against RandomBot (10 games)
+# Probabilistic testing settings. Game i of a run uses seed PROB_SEED + i for
+# both the engine and the players, so any run can be repeated exactly (POSIX
+# sh, which make uses, has no $RANDOM). PLAYGAME is the engine command.
+PROB_GAMES ?= 10
+PROB_TURNS ?= 1000
+PROB_SEED ?= $(SEED)
+PROB_MAP ?= maps/maze/maze_02p_01.map
+PLAYGAME ?= "$(PYTHON_BIN)" src/tools/playgame.py
+
+# Play PROB_GAMES games of bot.py (player_0) against sample bot $(1)
+# (player_1). The outcome comes from the winner field of the engine's RESULT
+# line; a game with no RESULT line or winner=error counts as an error, never
+# as a draw.
+define prob_games
+@echo "Testing vs $(1) ($(PROB_GAMES) games, $(PROB_TURNS) turns)..."
+@wins=0; losses=0; draws=0; errors=0; \
+for i in $$(seq 1 $(PROB_GAMES)); do \
+	seed=$$(($(PROB_SEED) + $$i)); \
+	line=$$(PYTHONPATH=. $(PLAYGAME) \
+		--engine_seed $$seed \
+		--player_seed $$seed \
+		--end_wait=0.0 \
+		--log_dir game_logs \
+		--turns $(PROB_TURNS) \
+		--map_file "$(PROB_MAP)" \
+		"python3 src/bots/bot.py" \
+		"python3 src/sample_bots/python/$(1).py" 2>/dev/null | \
+		grep '^RESULT ' | tail -n 1); \
+	winner=$$(printf '%s\n' "$$line" | sed -n 's/.* winner=\([^ ]*\) .*/\1/p'); \
+	ours=$$(printf '%s\n' "$$line" | sed -n 's/.* player_0=[^ ]*:rank=[^,]*,score=\([^,]*\),.*/\1/p'); \
+	theirs=$$(printf '%s\n' "$$line" | sed -n 's/.* player_1=[^ ]*:rank=[^,]*,score=\([^,]*\),.*/\1/p'); \
+	case "$$winner" in \
+		player_0) outcome=win; wins=$$((wins + 1)) ;; \
+		player_1) outcome=loss; losses=$$((losses + 1)) ;; \
+		tie\(*) outcome=draw; draws=$$((draws + 1)) ;; \
+		*) outcome=error; errors=$$((errors + 1)) ;; \
+	esac; \
+	echo "  Game $$i/$(PROB_GAMES) seed=$$seed: $$outcome (score $${ours:-?}-$${theirs:-?}, winner=$${winner:-none})"; \
+done; \
+rate=$$(awk -v w=$$wins -v n=$(PROB_GAMES) 'BEGIN { printf "%.1f", (n > 0 ? w * 100 / n : 0) }'); \
+echo "$(1): $$wins wins, $$losses losses, $$draws draws, $$errors errors ($$rate% win rate)"
+endef
+
 test-prob-random:
-	@echo "Testing vs RandomBot (10 games)..."
-	@GAMES=0; WINS=0; LOSSES=0; DRAWS=0; \
-	for i in $$(seq 1 10); do \
-		echo "  Game $$i/10..."; \
-		RESULT=$$(PYTHONPATH=. python3 src/tools/playgame.py \
-			--player_seed $$(($$RANDOM % 10000)) \
-			--end_wait=0.0 \
-			--log_dir game_logs \
-			--turns 1000 \
-			--map_file maps/maze/maze_02p_01.map \
-			"python3 src/bots/bot.py" \
-			"python3 src/sample_bots/python/RandomBot.py" 2>/dev/null | \
-			tail -1 | grep -o "score [0-9]* [0-9]*"); \
-		if [ -n "$$RESULT" ]; then \
-			MY_SCORE=$$(echo $$RESULT | awk '{print $$2}'); \
-			THEIR_SCORE=$$(echo $$RESULT | awk '{print $$3}'); \
-		else \
-			MY_SCORE=0; \
-			THEIR_SCORE=0; \
-		fi; \
-		GAMES=$$((GAMES + 1)); \
-		if [ "$$MY_SCORE" -gt "$$THEIR_SCORE" ]; then \
-			WINS=$$((WINS + 1)); \
-		elif [ "$$MY_SCORE" -lt "$$THEIR_SCORE" ]; then \
-			LOSSES=$$((LOSSES + 1)); \
-		else \
-			DRAWS=$$((DRAWS + 1)); \
-		fi; \
-	done; \
-	WIN_RATE=$$(echo "scale=1; $$WINS * 100 / $$GAMES" | bc); \
-	echo "RandomBot: $$WINS wins, $$LOSSES losses, $$DRAWS draws ($$WIN_RATE% win rate)"
+	$(call prob_games,RandomBot)
 
-# Probabilistic test against HunterBot (10 games)
 test-prob-hunter:
-	@echo "Testing vs HunterBot (10 games)..."
-	@GAMES=0; WINS=0; LOSSES=0; DRAWS=0; \
-	for i in $$(seq 1 10); do \
-		echo "  Game $$i/10..."; \
-		RESULT=$$(PYTHONPATH=. python3 src/tools/playgame.py \
-			--player_seed $$(($$RANDOM % 10000)) \
-			--end_wait=0.0 \
-			--log_dir game_logs \
-			--turns 1000 \
-			--map_file maps/maze/maze_02p_01.map \
-			"python3 src/bots/bot.py" \
-			"python3 src/sample_bots/python/HunterBot.py" 2>/dev/null | \
-			tail -1 | grep -o "score [0-9]* [0-9]*"); \
-		if [ -n "$$RESULT" ]; then \
-			MY_SCORE=$$(echo $$RESULT | awk '{print $$2}'); \
-			THEIR_SCORE=$$(echo $$RESULT | awk '{print $$3}'); \
-		else \
-			MY_SCORE=0; \
-			THEIR_SCORE=0; \
-		fi; \
-		GAMES=$$((GAMES + 1)); \
-		if [ "$$MY_SCORE" -gt "$$THEIR_SCORE" ]; then \
-			WINS=$$((WINS + 1)); \
-		elif [ "$$MY_SCORE" -lt "$$THEIR_SCORE" ]; then \
-			LOSSES=$$((LOSSES + 1)); \
-		else \
-			DRAWS=$$((DRAWS + 1)); \
-		fi; \
-	done; \
-	WIN_RATE=$$(echo "scale=1; $$WINS * 100 / $$GAMES" | bc); \
-	echo "HunterBot: $$WINS wins, $$LOSSES losses, $$DRAWS draws ($$WIN_RATE% win rate)"
+	$(call prob_games,HunterBot)
 
-# Probabilistic test against GreedyBot (10 games)
 test-prob-greedy:
-	@echo "Testing vs GreedyBot (10 games)..."
-	@GAMES=0; WINS=0; LOSSES=0; DRAWS=0; \
-	for i in $$(seq 1 10); do \
-		echo "  Game $$i/10..."; \
-		RESULT=$$(PYTHONPATH=. python3 src/tools/playgame.py \
-			--player_seed $$(($$RANDOM % 10000)) \
-			--end_wait=0.0 \
-			--log_dir game_logs \
-			--turns 1000 \
-			--map_file maps/maze/maze_02p_01.map \
-			"python3 src/bots/bot.py" \
-			"python3 src/sample_bots/python/GreedyBot.py" 2>/dev/null | \
-			tail -1 | grep -o "score [0-9]* [0-9]*"); \
-		if [ -n "$$RESULT" ]; then \
-			MY_SCORE=$$(echo $$RESULT | awk '{print $$2}'); \
-			THEIR_SCORE=$$(echo $$RESULT | awk '{print $$3}'); \
-		else \
-			MY_SCORE=0; \
-			THEIR_SCORE=0; \
-		fi; \
-		GAMES=$$((GAMES + 1)); \
-		if [ "$$MY_SCORE" -gt "$$THEIR_SCORE" ]; then \
-			WINS=$$((WINS + 1)); \
-		elif [ "$$MY_SCORE" -lt "$$THEIR_SCORE" ]; then \
-			LOSSES=$$((LOSSES + 1)); \
-		else \
-			DRAWS=$$((DRAWS + 1)); \
-		fi; \
-	done; \
-	WIN_RATE=$$(echo "scale=1; $$WINS * 100 / $$GAMES" | bc); \
-	echo "GreedyBot: $$WINS wins, $$LOSSES losses, $$DRAWS draws ($$WIN_RATE% win rate)"
+	$(call prob_games,GreedyBot)
 
-# Probabilistic test against LeftyBot (10 games)
 test-prob-lefty:
-	@echo "Testing vs LeftyBot (10 games)..."
-	@GAMES=0; WINS=0; LOSSES=0; DRAWS=0; \
-	for i in $$(seq 1 10); do \
-		echo "  Game $$i/10..."; \
-		RESULT=$$(PYTHONPATH=. python3 src/tools/playgame.py \
-			--player_seed $$(($$RANDOM % 10000)) \
-			--end_wait=0.0 \
-			--log_dir game_logs \
-			--turns 1000 \
-			--map_file maps/maze/maze_02p_01.map \
-			"python3 src/bots/bot.py" \
-			"python3 src/sample_bots/python/LeftyBot.py" 2>/dev/null | \
-			tail -1 | grep -o "score [0-9]* [0-9]*"); \
-		if [ -n "$$RESULT" ]; then \
-			MY_SCORE=$$(echo $$RESULT | awk '{print $$2}'); \
-			THEIR_SCORE=$$(echo $$RESULT | awk '{print $$3}'); \
-		else \
-			MY_SCORE=0; \
-			THEIR_SCORE=0; \
-		fi; \
-		GAMES=$$((GAMES + 1)); \
-		if [ "$$MY_SCORE" -gt "$$THEIR_SCORE" ]; then \
-			WINS=$$((WINS + 1)); \
-		elif [ "$$MY_SCORE" -lt "$$THEIR_SCORE" ]; then \
-			LOSSES=$$((LOSSES + 1)); \
-		else \
-			DRAWS=$$((DRAWS + 1)); \
-		fi; \
-	done; \
-	WIN_RATE=$$(echo "scale=1; $$WINS * 100 / $$GAMES" | bc); \
-	echo "LeftyBot: $$WINS wins, $$LOSSES losses, $$DRAWS draws ($$WIN_RATE% win rate)"
+	$(call prob_games,LeftyBot)
 
 # Test with live visualization
 test-visualize:
 	@echo "Running test with live visualization..."
-	PYTHONPATH=. python3 src/tools/playgame.py \
+	PYTHONPATH=. "$(PYTHON_BIN)" src/tools/playgame.py \
 		-So \
 		--player_seed 42 \
 		--end_wait=0.25 \
@@ -511,7 +443,7 @@ test-visualize:
 # Open the retained current-SHA replay used by the public evidence packet.
 visualize-evidence:
 	@echo "Opening retained evidence replay..."
-	@python3 visualizer/visualize_locally.py \
+	@"$(PYTHON_BIN)" visualizer/visualize_locally.py \
 		results/current-evidence-v1/replay/four-player-final.replay
 
 # Visualize the most recent game replay
@@ -519,7 +451,7 @@ visualize-latest:
 	@echo "Visualizing latest game replay..."
 	@LATEST_REPLAY=$$(ls -t game_logs/*.replay 2>/dev/null | head -1); \
 	if [ -n "$$LATEST_REPLAY" ]; then \
-		python3 visualizer/visualize_locally.py "$$LATEST_REPLAY"; \
+		"$(PYTHON_BIN)" visualizer/visualize_locally.py "$$LATEST_REPLAY"; \
 	else \
 		echo "No replay files found in game_logs/"; \
 	fi
@@ -593,24 +525,24 @@ analyze:
 # stable RESULT line emitted by playgame.py.
 benchmark:
 	@echo "Running benchmark suite (5 games / matchup, 1000-turn cap)..."
-	@python3 scripts/benchmark.py --seed $(SEED)
+	@"$(PYTHON_BIN)" scripts/benchmark.py --seed $(SEED)
 
 # Fast smoke-benchmark — 2 games per matchup, 200-turn cap (~30s total).
 # Useful in CI / sanity checks.
 benchmark-quick:
 	@echo "Running quick benchmark (2 games / matchup, 200-turn cap)..."
-	@python3 scripts/benchmark.py --quick --seed $(SEED)
+	@"$(PYTHON_BIN)" scripts/benchmark.py --quick --seed $(SEED)
 
 # Run the benchmark suite using the partial Xathis reimplementation as the bot
 # under test, providing a regression baseline for its implemented phases.
 benchmark-xathis:
 	@echo "Running benchmark with XathisBot as the bot under test..."
-	@python3 scripts/benchmark.py --bot src/bots/xathis_bot.py --seed $(SEED)
+	@"$(PYTHON_BIN)" scripts/benchmark.py --bot src/bots/xathis_bot.py --seed $(SEED)
 
 # Repeated local comparison for the recovered influence-map baseline.
 benchmark-influence:
 	@echo "Running benchmark with InfluenceBot as the bot under test..."
-	@python3 scripts/benchmark.py --bot src/bots/influence_bot.py --seed $(SEED)
+	@"$(PYTHON_BIN)" scripts/benchmark.py --bot src/bots/influence_bot.py --seed $(SEED)
 
 # Validate raw against fast output
 validate:

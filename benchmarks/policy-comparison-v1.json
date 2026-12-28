@@ -1,0 +1,125 @@
+{
+  "benchmark_id": "policy-comparison-v1",
+  "bots": [
+    {
+      "name": "AdvancedBot",
+      "path": "src/bots/bot.py",
+      "sha256": "c4ae0375670431f337641fe7e66109f90314f0c2d0879b9f4b436623a14e4465"
+    },
+    {
+      "name": "InfluenceBot",
+      "path": "src/bots/influence_bot.py",
+      "sha256": "284ed16dbe0e4f87d52d09c6756dfffb1030d76cd8c48697b6e48118ef18dee3"
+    }
+  ],
+  "code_sha": "d2b621ce1dabfc45aaca04cff9b3dc57934a6375",
+  "command": "uv run python scripts/compare_policies.py --benchmark-id policy-comparison-v1 --maps maps/maze/maze_02p_01.map maps/maze/maze_02p_02.map maps/random_walk/random_walk_02p_01.map --seeds 42,101,202 --turns 300",
+  "game_rules": {
+    "attack": "focus",
+    "attackradius2": 5,
+    "cutoff_percent": 0.85,
+    "cutoff_turn": 150,
+    "end_wait": 0.1,
+    "food": "symmetric",
+    "food_rate": [
+      5,
+      11
+    ],
+    "food_start": [
+      75,
+      175
+    ],
+    "food_turn": [
+      19,
+      37
+    ],
+    "food_visible": [
+      3,
+      5
+    ],
+    "kill_points": 2,
+    "loadtime": 3000,
+    "spawnradius2": 1,
+    "turntime": 1000,
+    "viewradius2": 77
+  },
+  "games": 18,
+  "limitations": [
+    "Each (map, seed) pair is two games; the seed and map counts bound how far any win rate generalizes.",
+    "Turn time is wall-clock (game_rules.turntime ms); a heavily loaded machine can turn a slow move into a timeout and change the result.",
+    "Explored coverage is recomputed offline from ant moves with the engine's vision radius; it counts water squares seen and is not an engine field.",
+    "Food gathered counts food the engine credited to one player; contested food that vanished is credited to nobody.",
+    "Results describe this exact code revision, maps, seeds, and turn cap only."
+  ],
+  "maps": [
+    {
+      "cols": 96,
+      "path": "maps/maze/maze_02p_01.map",
+      "players": 2,
+      "rows": 60,
+      "sha256": "8ab9927bfa362827614fe5fd5aea3c5f341a697fbce35eeb54e5bb2e1c33415e"
+    },
+    {
+      "cols": 72,
+      "path": "maps/maze/maze_02p_02.map",
+      "players": 2,
+      "rows": 72,
+      "sha256": "6038203ad0615b687cca0ab4bd55c1f1e401ba9f00ff6500fc5d4a783589e7ea"
+    },
+    {
+      "cols": 64,
+      "path": "maps/random_walk/random_walk_02p_01.map",
+      "players": 2,
+      "rows": 64,
+      "sha256": "4480a8508c4fe6a3512920ef1d89f9a0a1f52e400d3b5ca3ba5c8c2cce33c6fd"
+    }
+  ],
+  "metrics": {
+    "1_reliability": "engine errors; per-bot status (crashed, timeout, invalid, eliminated); invalid and ignored order counts; stderr line counts",
+    "2_outcomes": "wins, losses, draws, score differential per policy, per seat, per map, and per seat-swapped pair",
+    "3_growth": "ants alive per turn (peak, final, ant-turns), food gathered from replay food ownership, hive_history, score history",
+    "4_coverage": "squares seen at least once, reconstructed from replay ant orders and viewradius2; map size, game_length, cutoff",
+    "5_survival": "final status, ants lost, ant survival rate, hills lost, opposing hills razed, hill outcome",
+    "6_provenance": "this spec plus a manifest hashing every packet file"
+  },
+  "outcome_rules": {
+    "draw": "both final scores are equal",
+    "error": "the engine raised before producing a result",
+    "loss": "the policy's final score is less than its opponent's",
+    "pair": "each (map, seed) is played from both seats; a sweep means one policy won both games, split means each won from one seat",
+    "win": "the policy's final score is greater than its opponent's"
+  },
+  "purpose": "Frozen head-to-head comparison required by docs/STRATEGY_LINEAGE.md before changing the default algorithmic policy.",
+  "repository": "T-Py-T/ants-strategy-agent",
+  "representative_replay": {
+    "map": "maps/maze/maze_02p_01.map",
+    "path": "replay/representative.replay",
+    "seating": [
+      "AdvancedBot",
+      "InfluenceBot"
+    ],
+    "seed": 42
+  },
+  "runner": "scripts/compare_policies.py",
+  "runner_sha256": "929a603cb88094ef273449b4bf841747182360e2f26863311e26e5603e805ea1",
+  "schema_version": 1,
+  "seat_swap": true,
+  "seatings": [
+    [
+      "AdvancedBot",
+      "InfluenceBot"
+    ],
+    [
+      "InfluenceBot",
+      "AdvancedBot"
+    ]
+  ],
+  "seed_derivation": "engine_seed and player_seed both equal the listed seed; both seatings of a (map, seed) pair share it",
+  "seeds": [
+    42,
+    101,
+    202
+  ],
+  "turn_limit": 300,
+  "worktree_clean": true
+}

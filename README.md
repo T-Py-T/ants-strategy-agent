@@ -12,9 +12,10 @@ the whole loop runs on your laptop.
 [![CI](https://github.com/T-Py-T/ants-strategy-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/T-Py-T/ants-strategy-agent/actions/workflows/ci.yml?query=branch%3Amain)
 
 [Getting started](#getting-started) ·
+[Quickstart](docs/QUICKSTART.md) ·
 [Demo](#demo-play-a-match-then-replay-one) ·
 [How the bot thinks](#how-the-bot-thinks) ·
-[Benchmarks](#benchmarks-and-the-retained-result-packet) ·
+[Benchmarks](#benchmarks-and-the-retained-result-packets) ·
 [Contributing](#contributing)
 
 ![Replay viewer: a four-player maze with fog of war, colony hills, score and ant-count history, and playback controls](docs/assets/replay-current-evidence.png)
@@ -38,6 +39,9 @@ the whole loop runs on your laptop.
   prose in this README.
 
 ## Getting started
+
+New here? [docs/QUICKSTART.md](docs/QUICKSTART.md) is the shortest guided path:
+install, run the tests, play one game, and open the retained replay.
 
 ### Prerequisites
 
@@ -77,7 +81,8 @@ make docker-test
 ```
 
 Both targets use Podman when it is installed and Docker otherwise. CI builds
-the image and runs `make test` inside it.
+the image and runs `make test` inside it when the `Dockerfile`, dependencies,
+`Makefile`, or `src/` change.
 
 ## Demo: play a match, then replay one
 
@@ -177,7 +182,7 @@ The original Java Xathis source is preserved under
 is a partial port, so results against it describe that port, not the
 historical leaderboard winner.
 
-## Benchmarks and the retained result packet
+## Benchmarks and the retained result packets
 
 Run a benchmark suite, or its short smoke configuration:
 
@@ -196,8 +201,23 @@ machine-readable aggregate and per-game results, raw runner output, the
 four-player replay shown above, an environment record, and a manifest that
 hashes every file. It records 14 games against fixed local opponents, all
 draws. That is the whole observed result: no wins, and no claim that the bot
-is strong or weak. The packet's own
-[README](results/current-evidence-v1/README.md) explains how to reproduce it.
+is strong or weak. It was last refreshed after a fix to `bot.py` changed the
+bot under test; the refreshed run reproduced the same deterministic result and
+replay. The packet's own [README](results/current-evidence-v1/README.md)
+explains how to reproduce it.
+
+[`results/policy-comparison-v1/`](results/policy-comparison-v1/) compares the
+two main policies head to head. `scripts/compare_policies.py` played
+`AdvancedBot` against `InfluenceBot` on three two-player maps, three seeds,
+and both seat orders: 18 games with a 300-turn cap and 0 engine errors.
+`InfluenceBot` won 11, lost 0, and drew 7; all 6 games on one maze were 1-1
+draws at the turn cap. That count is bounded by those maps, seeds, and that
+horizon. It is not a claim that either policy is stronger in general, and
+`AdvancedBot` stays the default. The full measurements and their limits are in
+[docs/STRATEGY_LINEAGE.md](docs/STRATEGY_LINEAGE.md#retained-comparison-policy-comparison-v1).
+Run it again with `uv run python scripts/compare_policies.py` (about three
+minutes on a laptop) and compare against the packet's
+`deterministic-result.json`.
 
 Repeating any result needs the same code revision, map, arguments, bot
 revisions, engine seed and player seed.
@@ -211,9 +231,10 @@ src/
 ├── sample_bots/        # fixed opponents in several languages
 └── tools/              # match runner and map generation
 tests/                  # unit, integration, and game regressions
-scripts/                # benchmarks and result analysis
+scripts/                # benchmarks, policy comparison, CI gate, and analysis
 visualizer/             # local browser replay viewer
 maps/                   # bundled challenge maps
+benchmarks/             # frozen workload specs for the result packets
 results/                # versioned result packets
 docs/reference/xathis/  # preserved historical Xathis source
 ```
@@ -241,10 +262,22 @@ opponent, faster engine paths, or viewer improvements.
    ```
 
 3. Make the change and add tests for anything executable.
-4. Run `uv run --all-extras pre-commit run --all-files` and `uv run make test`.
+4. Run the local gate: `uv run --all-extras pre-commit run --all-files` and
+   `uv run make test`, or `RUN_INTEGRATION=1 ./scripts/ci-local.sh`, which
+   runs the same hooks, unit tests, and integration game as hosted CI.
 5. Open a pull request against `main` that explains the change and how you
    validated it. If it changes match behaviour, include the seeds, maps and
    replay.
+
+CI enforces `pre-commit` and runs the unit tests through the same
+[`scripts/ci-local.sh`](scripts/ci-local.sh). The local run of `pre-commit` and
+`./scripts/ci-local.sh` is the primary gate: hosted GitHub Actions runs can be
+paused, for example when account billing holds them, so report the local result
+in the pull request either way.
+
+Dependency and Dependabot updates follow
+[docs/DEPENDENCY_UPDATES.md](docs/DEPENDENCY_UPDATES.md), which says when the
+retained evidence packets must be refreshed.
 
 The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md). Please report security
 issues privately as described in [SECURITY.md](SECURITY.md).

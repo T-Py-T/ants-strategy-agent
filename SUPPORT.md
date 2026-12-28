@@ -1,26 +1,19 @@
 # Support
 
-For a focused support request, include the relevant command or reproduction,
-the revision involved, and the evidence that was retained. Do not include
-credentials, private keys, tokens, or other sensitive material.
+Use the channel that matches the request:
 
-## Tip-cites
+| Request | Where to go |
+|---------|-------------|
+| Bug report, usage question, or feature proposal | Open a [GitHub issue](https://github.com/T-Py-T/ants-strategy-agent/issues). |
+| Security vulnerability | Report it privately as described in [SECURITY.md](SECURITY.md); do not open a public issue. |
+| Conduct concern | Follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md#reporting). |
+| Setup, local validation, or contributing a change | Start with [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/QUICKSTART.md](docs/QUICKSTART.md). |
+| Dependency or Dependabot updates | See [docs/DEPENDENCY_UPDATES.md](docs/DEPENDENCY_UPDATES.md). |
 
-A tip-cite is a compact provenance pointer for a merged change. Include the
-pull-request number and the first eight hexadecimal characters of the **merge
-commit on `main`**:
+For an issue, include the command or reproduction steps, the revision you ran,
+what you expected, and what happened, with any retained log or replay that
+shows it. Do not include credentials, private keys, tokens, or other sensitive
+material.
 
-```text
-T-Py-T/ants-strategy-agent #<PR> <8-char-main-tip>
-```
-
-Use the merge commit on `main`, not a branch tip or an unmerged commit. The
-Steward resolves the short tip against `main` when the full SHA or merge
-context is needed.
-
-## Status boundary
-
-A tip-cite records provenance; it does not make work `READY`. A merged pull
-request, passing checks, or a tip-cite is not by itself evidence of readiness.
-Blocked, incomplete, or untested work remains so, and this document makes no
-`READY` claim or invents one.
+This is a volunteer-maintained project. Issues are read and answered as time
+allows; there is no guaranteed response time.

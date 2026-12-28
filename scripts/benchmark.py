@@ -134,6 +134,15 @@ def parse_result_line(stdout: str) -> Optional[GameOutcome]:
     )
 
 
+def bot_command(bot_path) -> str:
+    """Return a playgame bot command that runs ``bot_path`` with this Python.
+
+    playgame parses bot commands with shell rules, so both paths are quoted:
+    an interpreter or checkout under a folder with spaces stays one word.
+    """
+    return shlex.join([sys.executable, str(bot_path)])
+
+
 def run_one_game(
     *,
     bots: Sequence[str],
@@ -363,31 +372,31 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         else random.SystemRandom().randint(1, 2**63 - 1)
     )
     rng = random.Random(master_seed)
-    bot = "{0} {1}".format(sys.executable, args.bot)
-    sample = "{0} src/sample_bots/python".format(sys.executable)
+    bot = bot_command(args.bot)
+    sample = "src/sample_bots/python"
 
     map_file = (REPO_ROOT / args.map).resolve()
     map_4p = (REPO_ROOT / args.map_4p).resolve()
     log_dir = (REPO_ROOT / args.log_dir).resolve()
     log_dir.mkdir(parents=True, exist_ok=True)
 
-    xathis = "{0} src/bots/xathis_bot.py".format(sys.executable)
+    xathis = bot_command("src/bots/xathis_bot.py")
 
     matchups = [
-        ("vs_RandomBot", [bot, f"{sample}/RandomBot.py"], map_file),
-        ("vs_HoldBot", [bot, f"{sample}/HoldBot.py"], map_file),
-        ("vs_HunterBot", [bot, f"{sample}/HunterBot.py"], map_file),
-        ("vs_GreedyBot", [bot, f"{sample}/GreedyBot.py"], map_file),
-        ("vs_LeftyBot", [bot, f"{sample}/LeftyBot.py"], map_file),
+        ("vs_RandomBot", [bot, bot_command(f"{sample}/RandomBot.py")], map_file),
+        ("vs_HoldBot", [bot, bot_command(f"{sample}/HoldBot.py")], map_file),
+        ("vs_HunterBot", [bot, bot_command(f"{sample}/HunterBot.py")], map_file),
+        ("vs_GreedyBot", [bot, bot_command(f"{sample}/GreedyBot.py")], map_file),
+        ("vs_LeftyBot", [bot, bot_command(f"{sample}/LeftyBot.py")], map_file),
         # Partial local Xathis reimplementation used as a regression opponent.
         ("vs_XathisBot", [bot, xathis], map_file),
         (
             "Four_Player",
             [
                 bot,
-                f"{sample}/RandomBot.py",
-                f"{sample}/HunterBot.py",
-                f"{sample}/GreedyBot.py",
+                bot_command(f"{sample}/RandomBot.py"),
+                bot_command(f"{sample}/HunterBot.py"),
+                bot_command(f"{sample}/GreedyBot.py"),
             ],
             map_4p,
         ),

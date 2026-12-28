@@ -1,0 +1,5018 @@
+{
+  "aggregate": {
+    "cutoff_reasons": {
+      "lone survivor": 7,
+      "rank stabilized": 4,
+      "turn limit reached": 7
+    },
+    "engine_errors": 0,
+    "games": 18,
+    "mean_game_length": 254.2778,
+    "pairs": {
+      "results": {
+        "InfluenceBot edge": 1,
+        "InfluenceBot sweep": 5,
+        "level": 3
+      },
+      "total": 9
+    },
+    "policies": {
+      "AdvancedBot": {
+        "by_map": {
+          "maps/maze/maze_02p_01.map": {
+            "draws": 6,
+            "errors": 0,
+            "games": 6,
+            "losses": 0,
+            "score_diff_mean": 0.0,
+            "score_diff_total": 0,
+            "win_rate": 0.0,
+            "wins": 0
+          },
+          "maps/maze/maze_02p_02.map": {
+            "draws": 1,
+            "errors": 0,
+            "games": 6,
+            "losses": 5,
+            "score_diff_mean": -2.0,
+            "score_diff_total": -12,
+            "win_rate": 0.0,
+            "wins": 0
+          },
+          "maps/random_walk/random_walk_02p_01.map": {
+            "draws": 0,
+            "errors": 0,
+            "games": 6,
+            "losses": 6,
+            "score_diff_mean": -2.6667,
+            "score_diff_total": -16,
+            "win_rate": 0.0,
+            "wins": 0
+          }
+        },
+        "by_seat": {
+          "player_0": {
+            "draws": 4,
+            "errors": 0,
+            "games": 9,
+            "losses": 5,
+            "score_diff_mean": -1.3333,
+            "score_diff_total": -12,
+            "win_rate": 0.0,
+            "wins": 0
+          },
+          "player_1": {
+            "draws": 3,
+            "errors": 0,
+            "games": 9,
+            "losses": 6,
+            "score_diff_mean": -1.7778,
+            "score_diff_total": -16,
+            "win_rate": 0.0,
+            "wins": 0
+          }
+        },
+        "coverage": {
+          "max_explored_fraction": 0.2666,
+          "mean_explored_fraction": 0.1552,
+          "min_explored_fraction": 0.0816
+        },
+        "growth": {
+          "mean_ant_turns": 1863.3333,
+          "mean_final_ants": 4.0556,
+          "mean_food_gathered": 10.6667,
+          "mean_peak_ants": 10.6111,
+          "total_food_gathered": 192
+        },
+        "overall": {
+          "draws": 7,
+          "errors": 0,
+          "games": 18,
+          "losses": 11,
+          "score_diff_mean": -1.5556,
+          "score_diff_total": -28,
+          "win_rate": 0.0,
+          "wins": 0
+        },
+        "reliability": {
+          "crashed_games": 0,
+          "eliminated_games": 7,
+          "engine_error_games": 0,
+          "ignored_orders": 0,
+          "invalid_orders": 0,
+          "invalid_status_games": 0,
+          "stderr_lines": 0,
+          "timeout_games": 0
+        },
+        "survival": {
+          "games_hills_intact": 12,
+          "games_survived": 11,
+          "hills_lost": 6,
+          "mean_ant_survival_rate": 0.412,
+          "opponent_hills_razed": 0,
+          "total_ants_lost": 136
+        }
+      },
+      "InfluenceBot": {
+        "by_map": {
+          "maps/maze/maze_02p_01.map": {
+            "draws": 6,
+            "errors": 0,
+            "games": 6,
+            "losses": 0,
+            "score_diff_mean": 0.0,
+            "score_diff_total": 0,
+            "win_rate": 0.0,
+            "wins": 0
+          },
+          "maps/maze/maze_02p_02.map": {
+            "draws": 1,
+            "errors": 0,
+            "games": 6,
+            "losses": 0,
+            "score_diff_mean": 2.0,
+            "score_diff_total": 12,
+            "win_rate": 0.8333,
+            "wins": 5
+          },
+          "maps/random_walk/random_walk_02p_01.map": {
+            "draws": 0,
+            "errors": 0,
+            "games": 6,
+            "losses": 0,
+            "score_diff_mean": 2.6667,
+            "score_diff_total": 16,
+            "win_rate": 1.0,
+            "wins": 6
+          }
+        },
+        "by_seat": {
+          "player_0": {
+            "draws": 3,
+            "errors": 0,
+            "games": 9,
+            "losses": 0,
+            "score_diff_mean": 1.7778,
+            "score_diff_total": 16,
+            "win_rate": 0.6667,
+            "wins": 6
+          },
+          "player_1": {
+            "draws": 4,
+            "errors": 0,
+            "games": 9,
+            "losses": 0,
+            "score_diff_mean": 1.3333,
+            "score_diff_total": 12,
+            "win_rate": 0.5556,
+            "wins": 5
+          }
+        },
+        "coverage": {
+          "max_explored_fraction": 1.0,
+          "mean_explored_fraction": 0.904,
+          "min_explored_fraction": 0.6252
+        },
+        "growth": {
+          "mean_ant_turns": 7157.7222,
+          "mean_final_ants": 65.0556,
+          "mean_food_gathered": 116.7778,
+          "mean_peak_ants": 65.4444,
+          "total_food_gathered": 2102
+        },
+        "overall": {
+          "draws": 7,
+          "errors": 0,
+          "games": 18,
+          "losses": 0,
+          "score_diff_mean": 1.5556,
+          "score_diff_total": 28,
+          "win_rate": 0.6111,
+          "wins": 11
+        },
+        "reliability": {
+          "crashed_games": 0,
+          "eliminated_games": 0,
+          "engine_error_games": 0,
+          "ignored_orders": 0,
+          "invalid_orders": 0,
+          "invalid_status_games": 0,
+          "stderr_lines": 0,
+          "timeout_games": 0
+        },
+        "survival": {
+          "games_hills_intact": 18,
+          "games_survived": 18,
+          "hills_lost": 0,
+          "mean_ant_survival_rate": 0.9451,
+          "opponent_hills_razed": 6,
+          "total_ants_lost": 99
+        }
+      }
+    },
+    "turn_limit_games": 7
+  },
+  "benchmark_id": "policy-comparison-v1",
+  "code_sha": "d2b621ce1dabfc45aaca04cff9b3dc57934a6375",
+  "games": [
+    {
+      "cutoff": "turn limit reached",
+      "engine_error": null,
+      "game_length": 300,
+      "land_squares": 3832,
+      "map": "maps/maze/maze_02p_01.map",
+      "map_cols": 96,
+      "map_rows": 60,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.1028,
+            "explored_squares": 592,
+            "squares_occupied": 65
+          },
+          "growth": {
+            "ant_turns": 2305,
+            "ants_spawned": 10,
+            "final_ants": 10,
+            "food_gathered": 9,
+            "hive_final": 0,
+            "hive_peak": 2,
+            "initial_ants": 1,
+            "peak_ants": 10,
+            "peak_ants_turn": 264,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "AdvancedBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0773,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.0958,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.0958,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.096,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.0969,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.0988,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1002,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1024,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.1028,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.1028,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.85,
+            "explored_squares": 4896,
+            "squares_occupied": 725
+          },
+          "growth": {
+            "ant_turns": 2449,
+            "ants_spawned": 19,
+            "final_ants": 19,
+            "food_gathered": 120,
+            "hive_final": 102,
+            "hive_peak": 102,
+            "initial_ants": 1,
+            "peak_ants": 19,
+            "peak_ants_turn": 267,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1182,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1667,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.213,
+              "food_gathered": 16,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.2898,
+              "food_gathered": 22,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.3465,
+              "food_gathered": 23,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.4076,
+              "food_gathered": 35,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.5212,
+              "food_gathered": 48,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.7097,
+              "food_gathered": 70,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 19,
+              "explored_fraction": 0.7861,
+              "food_gathered": 97,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 19,
+              "explored_fraction": 0.85,
+              "food_gathered": 120,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 1,
+      "reached_turn_limit": true,
+      "seating": [
+        "AdvancedBot",
+        "InfluenceBot"
+      ],
+      "seed": 42,
+      "turn_limit": 300,
+      "winning_turn": 1
+    },
+    {
+      "cutoff": "turn limit reached",
+      "engine_error": null,
+      "game_length": 300,
+      "land_squares": 3832,
+      "map": "maps/maze/maze_02p_01.map",
+      "map_cols": 96,
+      "map_rows": 60,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.8431,
+            "explored_squares": 4856,
+            "squares_occupied": 702
+          },
+          "growth": {
+            "ant_turns": 2225,
+            "ants_spawned": 14,
+            "final_ants": 14,
+            "food_gathered": 121,
+            "hive_final": 108,
+            "hive_peak": 108,
+            "initial_ants": 1,
+            "peak_ants": 14,
+            "peak_ants_turn": 264,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1182,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1667,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.213,
+              "food_gathered": 16,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.2898,
+              "food_gathered": 22,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.3465,
+              "food_gathered": 23,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.4076,
+              "food_gathered": 35,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.5212,
+              "food_gathered": 48,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.7097,
+              "food_gathered": 70,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 14,
+              "explored_fraction": 0.7714,
+              "food_gathered": 97,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 14,
+              "explored_fraction": 0.8431,
+              "food_gathered": 121,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.1028,
+            "explored_squares": 592,
+            "squares_occupied": 65
+          },
+          "growth": {
+            "ant_turns": 2305,
+            "ants_spawned": 10,
+            "final_ants": 10,
+            "food_gathered": 9,
+            "hive_final": 0,
+            "hive_peak": 2,
+            "initial_ants": 1,
+            "peak_ants": 10,
+            "peak_ants_turn": 264,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "AdvancedBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0773,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.0958,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.0958,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.096,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.0969,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.0988,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1002,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1024,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.1028,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.1028,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 1,
+      "reached_turn_limit": true,
+      "seating": [
+        "InfluenceBot",
+        "AdvancedBot"
+      ],
+      "seed": 42,
+      "turn_limit": 300,
+      "winning_turn": 1
+    },
+    {
+      "cutoff": "turn limit reached",
+      "engine_error": null,
+      "game_length": 300,
+      "land_squares": 3832,
+      "map": "maps/maze/maze_02p_01.map",
+      "map_cols": 96,
+      "map_rows": 60,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.0816,
+            "explored_squares": 470,
+            "squares_occupied": 36
+          },
+          "growth": {
+            "ant_turns": 1600,
+            "ants_spawned": 7,
+            "final_ants": 7,
+            "food_gathered": 6,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 7,
+            "peak_ants_turn": 256,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "AdvancedBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0773,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0806,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.0816,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.0816,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.0816,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.6707,
+            "explored_squares": 3863,
+            "squares_occupied": 578
+          },
+          "growth": {
+            "ant_turns": 2203,
+            "ants_spawned": 19,
+            "final_ants": 19,
+            "food_gathered": 72,
+            "hive_final": 54,
+            "hive_peak": 54,
+            "initial_ants": 1,
+            "peak_ants": 19,
+            "peak_ants_turn": 278,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1207,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.1585,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.1672,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1672,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.2075,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.3135,
+              "food_gathered": 19,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.3993,
+              "food_gathered": 30,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.5028,
+              "food_gathered": 39,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 15,
+              "explored_fraction": 0.6024,
+              "food_gathered": 56,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 19,
+              "explored_fraction": 0.6707,
+              "food_gathered": 72,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 1,
+      "reached_turn_limit": true,
+      "seating": [
+        "AdvancedBot",
+        "InfluenceBot"
+      ],
+      "seed": 101,
+      "turn_limit": 300,
+      "winning_turn": 1
+    },
+    {
+      "cutoff": "turn limit reached",
+      "engine_error": null,
+      "game_length": 300,
+      "land_squares": 3832,
+      "map": "maps/maze/maze_02p_01.map",
+      "map_cols": 96,
+      "map_rows": 60,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.6342,
+            "explored_squares": 3653,
+            "squares_occupied": 535
+          },
+          "growth": {
+            "ant_turns": 1994,
+            "ants_spawned": 12,
+            "final_ants": 12,
+            "food_gathered": 68,
+            "hive_final": 57,
+            "hive_peak": 57,
+            "initial_ants": 1,
+            "peak_ants": 12,
+            "peak_ants_turn": 256,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1207,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.1585,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.1672,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1672,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.2075,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.3135,
+              "food_gathered": 19,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.3993,
+              "food_gathered": 30,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.5028,
+              "food_gathered": 39,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 12,
+              "explored_fraction": 0.6035,
+              "food_gathered": 56,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 12,
+              "explored_fraction": 0.6342,
+              "food_gathered": 68,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.0816,
+            "explored_squares": 470,
+            "squares_occupied": 36
+          },
+          "growth": {
+            "ant_turns": 1600,
+            "ants_spawned": 7,
+            "final_ants": 7,
+            "food_gathered": 6,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 7,
+            "peak_ants_turn": 256,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "AdvancedBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0773,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0806,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0807,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.0816,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.0816,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.0816,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 1,
+      "reached_turn_limit": true,
+      "seating": [
+        "InfluenceBot",
+        "AdvancedBot"
+      ],
+      "seed": 101,
+      "turn_limit": 300,
+      "winning_turn": 1
+    },
+    {
+      "cutoff": "turn limit reached",
+      "engine_error": null,
+      "game_length": 300,
+      "land_squares": 3832,
+      "map": "maps/maze/maze_02p_01.map",
+      "map_cols": 96,
+      "map_rows": 60,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.1066,
+            "explored_squares": 614,
+            "squares_occupied": 71
+          },
+          "growth": {
+            "ant_turns": 1923,
+            "ants_spawned": 9,
+            "final_ants": 9,
+            "food_gathered": 8,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 9,
+            "peak_ants_turn": 266,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "AdvancedBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0953,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0991,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.1019,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1031,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1054,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1066,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1066,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1066,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1066,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1066,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.6252,
+            "explored_squares": 3601,
+            "squares_occupied": 557
+          },
+          "growth": {
+            "ant_turns": 2129,
+            "ants_spawned": 20,
+            "final_ants": 20,
+            "food_gathered": 75,
+            "hive_final": 56,
+            "hive_peak": 56,
+            "initial_ants": 1,
+            "peak_ants": 20,
+            "peak_ants_turn": 290,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1161,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1528,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.18,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.2095,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.2446,
+              "food_gathered": 13,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.296,
+              "food_gathered": 16,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.3436,
+              "food_gathered": 22,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.4514,
+              "food_gathered": 40,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.5814,
+              "food_gathered": 57,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 20,
+              "explored_fraction": 0.6252,
+              "food_gathered": 75,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 1,
+      "reached_turn_limit": true,
+      "seating": [
+        "AdvancedBot",
+        "InfluenceBot"
+      ],
+      "seed": 202,
+      "turn_limit": 300,
+      "winning_turn": 1
+    },
+    {
+      "cutoff": "turn limit reached",
+      "engine_error": null,
+      "game_length": 300,
+      "land_squares": 3832,
+      "map": "maps/maze/maze_02p_01.map",
+      "map_cols": 96,
+      "map_rows": 60,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.6818,
+            "explored_squares": 3927,
+            "squares_occupied": 579
+          },
+          "growth": {
+            "ant_turns": 2026,
+            "ants_spawned": 14,
+            "final_ants": 14,
+            "food_gathered": 77,
+            "hive_final": 64,
+            "hive_peak": 64,
+            "initial_ants": 1,
+            "peak_ants": 14,
+            "peak_ants_turn": 278,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1161,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1528,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.18,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.2095,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.2446,
+              "food_gathered": 13,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.296,
+              "food_gathered": 16,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.3436,
+              "food_gathered": 22,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.4514,
+              "food_gathered": 40,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.584,
+              "food_gathered": 57,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 14,
+              "explored_fraction": 0.6818,
+              "food_gathered": 77,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.1073,
+            "explored_squares": 618,
+            "squares_occupied": 74
+          },
+          "growth": {
+            "ant_turns": 1903,
+            "ants_spawned": 9,
+            "final_ants": 9,
+            "food_gathered": 8,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 9,
+            "peak_ants_turn": 268,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "AdvancedBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 1.0,
+            "ants_lost": 0,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0418,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0953,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.0991,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.1019,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1031,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1061,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1073,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1073,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1073,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1073,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1073,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 1,
+      "reached_turn_limit": true,
+      "seating": [
+        "InfluenceBot",
+        "AdvancedBot"
+      ],
+      "seed": 202,
+      "turn_limit": 300,
+      "winning_turn": 1
+    },
+    {
+      "cutoff": "lone survivor",
+      "engine_error": null,
+      "game_length": 267,
+      "land_squares": 3342,
+      "map": "maps/maze/maze_02p_02.map",
+      "map_cols": 72,
+      "map_rows": 72,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.1271,
+            "explored_squares": 659,
+            "squares_occupied": 96
+          },
+          "growth": {
+            "ant_turns": 1813,
+            "ants_spawned": 10,
+            "final_ants": 0,
+            "food_gathered": 9,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 9,
+            "peak_ants_turn": 150,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 267,
+            "status": "eliminated",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": -2,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.0,
+            "ants_lost": 10,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1084,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1186,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1217,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1231,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1231,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.126,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.126,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.126,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 0,
+              "explored_fraction": 0.1271,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 267
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 1.0,
+            "explored_squares": 5184,
+            "squares_occupied": 1823
+          },
+          "growth": {
+            "ant_turns": 12208,
+            "ants_spawned": 97,
+            "final_ants": 89,
+            "food_gathered": 181,
+            "hive_final": 85,
+            "hive_peak": 88,
+            "initial_ants": 1,
+            "peak_ants": 90,
+            "peak_ants_turn": 266,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 267,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 2,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.9175,
+            "ants_lost": 8,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.184,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 15,
+              "explored_fraction": 0.3818,
+              "food_gathered": 14,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 25,
+              "explored_fraction": 0.7878,
+              "food_gathered": 36,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 43,
+              "explored_fraction": 0.9633,
+              "food_gathered": 63,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 57,
+              "explored_fraction": 0.9981,
+              "food_gathered": 98,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 63,
+              "explored_fraction": 1.0,
+              "food_gathered": 124,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 72,
+              "explored_fraction": 1.0,
+              "food_gathered": 143,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 86,
+              "explored_fraction": 1.0,
+              "food_gathered": 159,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 89,
+              "explored_fraction": 1.0,
+              "food_gathered": 181,
+              "score": 1,
+              "turn": 267
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 267,
+      "reached_turn_limit": false,
+      "seating": [
+        "AdvancedBot",
+        "InfluenceBot"
+      ],
+      "seed": 42,
+      "turn_limit": 300,
+      "winning_turn": 267
+    },
+    {
+      "cutoff": "lone survivor",
+      "engine_error": null,
+      "game_length": 210,
+      "land_squares": 3342,
+      "map": "maps/maze/maze_02p_02.map",
+      "map_cols": 72,
+      "map_rows": 72,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.9919,
+            "explored_squares": 5142,
+            "squares_occupied": 1646
+          },
+          "growth": {
+            "ant_turns": 8812,
+            "ants_spawned": 100,
+            "final_ants": 90,
+            "food_gathered": 134,
+            "hive_final": 35,
+            "hive_peak": 39,
+            "initial_ants": 1,
+            "peak_ants": 90,
+            "peak_ants_turn": 209,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 210,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 2,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.9,
+            "ants_lost": 10,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1713,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 15,
+              "explored_fraction": 0.3841,
+              "food_gathered": 16,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 33,
+              "explored_fraction": 0.7784,
+              "food_gathered": 37,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 48,
+              "explored_fraction": 0.9605,
+              "food_gathered": 69,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 68,
+              "explored_fraction": 0.9919,
+              "food_gathered": 99,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 78,
+              "explored_fraction": 0.9919,
+              "food_gathered": 117,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 90,
+              "explored_fraction": 0.9919,
+              "food_gathered": 134,
+              "score": 1,
+              "turn": 210
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.1314,
+            "explored_squares": 681,
+            "squares_occupied": 93
+          },
+          "growth": {
+            "ant_turns": 1184,
+            "ants_spawned": 9,
+            "final_ants": 0,
+            "food_gathered": 8,
+            "hive_final": 0,
+            "hive_peak": 2,
+            "initial_ants": 1,
+            "peak_ants": 8,
+            "peak_ants_turn": 45,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 210,
+            "status": "eliminated",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": -2,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.0,
+            "ants_lost": 9,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1073,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1163,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1229,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1314,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.1314,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 2,
+              "explored_fraction": 0.1314,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 0,
+              "explored_fraction": 0.1314,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 210
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 210,
+      "reached_turn_limit": false,
+      "seating": [
+        "InfluenceBot",
+        "AdvancedBot"
+      ],
+      "seed": 42,
+      "turn_limit": 300,
+      "winning_turn": 210
+    },
+    {
+      "cutoff": "turn limit reached",
+      "engine_error": null,
+      "game_length": 300,
+      "land_squares": 3342,
+      "map": "maps/maze/maze_02p_02.map",
+      "map_cols": 72,
+      "map_rows": 72,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.1478,
+            "explored_squares": 766,
+            "squares_occupied": 119
+          },
+          "growth": {
+            "ant_turns": 2788,
+            "ants_spawned": 14,
+            "final_ants": 11,
+            "food_gathered": 13,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 12,
+            "peak_ants_turn": 205,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "AdvancedBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.7857,
+            "ants_lost": 3,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1053,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.13,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1412,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.1449,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.1472,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.1472,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.1472,
+              "food_gathered": 11,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.1478,
+              "food_gathered": 12,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.1478,
+              "food_gathered": 13,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.1478,
+              "food_gathered": 13,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 1.0,
+            "explored_squares": 5184,
+            "squares_occupied": 1763
+          },
+          "growth": {
+            "ant_turns": 13651,
+            "ants_spawned": 111,
+            "final_ants": 107,
+            "food_gathered": 145,
+            "hive_final": 35,
+            "hive_peak": 37,
+            "initial_ants": 1,
+            "peak_ants": 107,
+            "peak_ants_turn": 300,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "draw",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 300,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": 0,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.964,
+            "ants_lost": 4,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1383,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.3156,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 19,
+              "explored_fraction": 0.436,
+              "food_gathered": 19,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 33,
+              "explored_fraction": 0.7797,
+              "food_gathered": 44,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 42,
+              "explored_fraction": 0.9144,
+              "food_gathered": 59,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 55,
+              "explored_fraction": 0.9809,
+              "food_gathered": 68,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 72,
+              "explored_fraction": 0.9942,
+              "food_gathered": 84,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 77,
+              "explored_fraction": 1.0,
+              "food_gathered": 105,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 89,
+              "explored_fraction": 1.0,
+              "food_gathered": 123,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 107,
+              "explored_fraction": 1.0,
+              "food_gathered": 145,
+              "score": 1,
+              "turn": 300
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 1,
+      "reached_turn_limit": true,
+      "seating": [
+        "AdvancedBot",
+        "InfluenceBot"
+      ],
+      "seed": 101,
+      "turn_limit": 300,
+      "winning_turn": 1
+    },
+    {
+      "cutoff": "lone survivor",
+      "engine_error": null,
+      "game_length": 184,
+      "land_squares": 3342,
+      "map": "maps/maze/maze_02p_02.map",
+      "map_cols": 72,
+      "map_rows": 72,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.9776,
+            "explored_squares": 5068,
+            "squares_occupied": 1314
+          },
+          "growth": {
+            "ant_turns": 5421,
+            "ants_spawned": 68,
+            "final_ants": 65,
+            "food_gathered": 81,
+            "hive_final": 14,
+            "hive_peak": 17,
+            "initial_ants": 1,
+            "peak_ants": 65,
+            "peak_ants_turn": 184,
+            "score_peak": 3
+          },
+          "opponent_score": 0,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 184,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 3,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.9559,
+            "ants_lost": 3,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 1
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.2056,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 13,
+              "explored_fraction": 0.3775,
+              "food_gathered": 12,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 22,
+              "explored_fraction": 0.5461,
+              "food_gathered": 23,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 41,
+              "explored_fraction": 0.7593,
+              "food_gathered": 42,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 56,
+              "explored_fraction": 0.9111,
+              "food_gathered": 62,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 61,
+              "explored_fraction": 0.9749,
+              "food_gathered": 77,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 65,
+              "explored_fraction": 0.9776,
+              "food_gathered": 81,
+              "score": 3,
+              "turn": 184
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.1076,
+            "explored_squares": 558,
+            "squares_occupied": 67
+          },
+          "growth": {
+            "ant_turns": 776,
+            "ants_spawned": 7,
+            "final_ants": 0,
+            "food_gathered": 6,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 6,
+            "peak_ants_turn": 112,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 184,
+            "status": "eliminated",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 0,
+          "score_diff": -3,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.0,
+            "ants_lost": 7,
+            "hill_outcome": "all_razed",
+            "hills_lost": 1,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.093,
+              "food_gathered": 3,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.0932,
+              "food_gathered": 3,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.1003,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1019,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 5,
+              "explored_fraction": 0.1063,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 2,
+              "explored_fraction": 0.1076,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 0,
+              "explored_fraction": 0.1076,
+              "food_gathered": 6,
+              "score": 0,
+              "turn": 184
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 184,
+      "reached_turn_limit": false,
+      "seating": [
+        "InfluenceBot",
+        "AdvancedBot"
+      ],
+      "seed": 101,
+      "turn_limit": 300,
+      "winning_turn": 184
+    },
+    {
+      "cutoff": "lone survivor",
+      "engine_error": null,
+      "game_length": 276,
+      "land_squares": 3342,
+      "map": "maps/maze/maze_02p_02.map",
+      "map_cols": 72,
+      "map_rows": 72,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.1186,
+            "explored_squares": 615,
+            "squares_occupied": 63
+          },
+          "growth": {
+            "ant_turns": 789,
+            "ants_spawned": 5,
+            "final_ants": 0,
+            "food_gathered": 4,
+            "hive_final": 0,
+            "hive_peak": 2,
+            "initial_ants": 1,
+            "peak_ants": 5,
+            "peak_ants_turn": 142,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 276,
+            "status": "eliminated",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": -2,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.0,
+            "ants_lost": 5,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 3,
+              "explored_fraction": 0.091,
+              "food_gathered": 2,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 3,
+              "explored_fraction": 0.091,
+              "food_gathered": 2,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 3,
+              "explored_fraction": 0.0912,
+              "food_gathered": 2,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 3,
+              "explored_fraction": 0.0984,
+              "food_gathered": 2,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1144,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1155,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 3,
+              "explored_fraction": 0.1184,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 1,
+              "explored_fraction": 0.1186,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 1,
+              "explored_fraction": 0.1186,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 0,
+              "explored_fraction": 0.1186,
+              "food_gathered": 4,
+              "score": 1,
+              "turn": 276
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 1.0,
+            "explored_squares": 5184,
+            "squares_occupied": 1748
+          },
+          "growth": {
+            "ant_turns": 8718,
+            "ants_spawned": 86,
+            "final_ants": 83,
+            "food_gathered": 130,
+            "hive_final": 45,
+            "hive_peak": 52,
+            "initial_ants": 1,
+            "peak_ants": 83,
+            "peak_ants_turn": 274,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 276,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 2,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.9651,
+            "ants_lost": 3,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1927,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.3175,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.4651,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 18,
+              "explored_fraction": 0.651,
+              "food_gathered": 22,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 35,
+              "explored_fraction": 0.8196,
+              "food_gathered": 35,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 42,
+              "explored_fraction": 0.973,
+              "food_gathered": 61,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 53,
+              "explored_fraction": 0.9994,
+              "food_gathered": 89,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 62,
+              "explored_fraction": 1.0,
+              "food_gathered": 109,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 82,
+              "explored_fraction": 1.0,
+              "food_gathered": 129,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 83,
+              "explored_fraction": 1.0,
+              "food_gathered": 130,
+              "score": 1,
+              "turn": 276
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 276,
+      "reached_turn_limit": false,
+      "seating": [
+        "AdvancedBot",
+        "InfluenceBot"
+      ],
+      "seed": 202,
+      "turn_limit": 300,
+      "winning_turn": 276
+    },
+    {
+      "cutoff": "rank stabilized",
+      "engine_error": null,
+      "game_length": 273,
+      "land_squares": 3342,
+      "map": "maps/maze/maze_02p_02.map",
+      "map_cols": 72,
+      "map_rows": 72,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.9983,
+            "explored_squares": 5175,
+            "squares_occupied": 1648
+          },
+          "growth": {
+            "ant_turns": 8985,
+            "ants_spawned": 91,
+            "final_ants": 86,
+            "food_gathered": 122,
+            "hive_final": 32,
+            "hive_peak": 35,
+            "initial_ants": 1,
+            "peak_ants": 86,
+            "peak_ants_turn": 273,
+            "score_peak": 3
+          },
+          "opponent_score": 0,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 273,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 3,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.9451,
+            "ants_lost": 5,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 1
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1811,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.2907,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.327,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 18,
+              "explored_fraction": 0.495,
+              "food_gathered": 19,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 34,
+              "explored_fraction": 0.7853,
+              "food_gathered": 37,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 46,
+              "explored_fraction": 0.9875,
+              "food_gathered": 62,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 60,
+              "explored_fraction": 0.9942,
+              "food_gathered": 94,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 73,
+              "explored_fraction": 0.9948,
+              "food_gathered": 107,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 84,
+              "explored_fraction": 0.9958,
+              "food_gathered": 120,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 86,
+              "explored_fraction": 0.9983,
+              "food_gathered": 122,
+              "score": 3,
+              "turn": 273
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.1397,
+            "explored_squares": 724,
+            "squares_occupied": 101
+          },
+          "growth": {
+            "ant_turns": 1547,
+            "ants_spawned": 9,
+            "final_ants": 1,
+            "food_gathered": 9,
+            "hive_final": 1,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 9,
+            "peak_ants_turn": 141,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 273,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 0,
+          "score_diff": -3,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.1111,
+            "ants_lost": 8,
+            "hill_outcome": "all_razed",
+            "hills_lost": 1,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0465,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.1051,
+              "food_gathered": 3,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.11,
+              "food_gathered": 3,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.1345,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1375,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1393,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1393,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1395,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 2,
+              "explored_fraction": 0.1397,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 1,
+              "explored_fraction": 0.1397,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 1,
+              "explored_fraction": 0.1397,
+              "food_gathered": 9,
+              "score": 0,
+              "turn": 273
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 273,
+      "reached_turn_limit": false,
+      "seating": [
+        "InfluenceBot",
+        "AdvancedBot"
+      ],
+      "seed": 202,
+      "turn_limit": 300,
+      "winning_turn": 273
+    },
+    {
+      "cutoff": "rank stabilized",
+      "engine_error": null,
+      "game_length": 193,
+      "land_squares": 3092,
+      "map": "maps/random_walk/random_walk_02p_01.map",
+      "map_cols": 64,
+      "map_rows": 64,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.2666,
+            "explored_squares": 1092,
+            "squares_occupied": 241
+          },
+          "growth": {
+            "ant_turns": 2318,
+            "ants_spawned": 20,
+            "final_ants": 4,
+            "food_gathered": 19,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 17,
+            "peak_ants_turn": 114,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 193,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 0,
+          "score_diff": -3,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.2,
+            "ants_lost": 16,
+            "hill_outcome": "all_razed",
+            "hills_lost": 1,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1846,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.2063,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 13,
+              "explored_fraction": 0.2292,
+              "food_gathered": 12,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 17,
+              "explored_fraction": 0.2412,
+              "food_gathered": 16,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 17,
+              "explored_fraction": 0.2495,
+              "food_gathered": 18,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.2539,
+              "food_gathered": 19,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.2666,
+              "food_gathered": 19,
+              "score": 0,
+              "turn": 193
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 1.0,
+            "explored_squares": 4096,
+            "squares_occupied": 1996
+          },
+          "growth": {
+            "ant_turns": 9579,
+            "ants_spawned": 106,
+            "final_ants": 94,
+            "food_gathered": 147,
+            "hive_final": 42,
+            "hive_peak": 42,
+            "initial_ants": 1,
+            "peak_ants": 95,
+            "peak_ants_turn": 179,
+            "score_peak": 3
+          },
+          "opponent_score": 0,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 193,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 3,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.8868,
+            "ants_lost": 12,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 1
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.2219,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 21,
+              "explored_fraction": 0.4744,
+              "food_gathered": 20,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 48,
+              "explored_fraction": 0.8386,
+              "food_gathered": 51,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 71,
+              "explored_fraction": 0.9993,
+              "food_gathered": 85,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 82,
+              "explored_fraction": 1.0,
+              "food_gathered": 111,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 95,
+              "explored_fraction": 1.0,
+              "food_gathered": 133,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 94,
+              "explored_fraction": 1.0,
+              "food_gathered": 147,
+              "score": 3,
+              "turn": 193
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 193,
+      "reached_turn_limit": false,
+      "seating": [
+        "AdvancedBot",
+        "InfluenceBot"
+      ],
+      "seed": 42,
+      "turn_limit": 300,
+      "winning_turn": 193
+    },
+    {
+      "cutoff": "lone survivor",
+      "engine_error": null,
+      "game_length": 187,
+      "land_squares": 3092,
+      "map": "maps/random_walk/random_walk_02p_01.map",
+      "map_cols": 64,
+      "map_rows": 64,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 1.0,
+            "explored_squares": 4096,
+            "squares_occupied": 1990
+          },
+          "growth": {
+            "ant_turns": 8444,
+            "ants_spawned": 95,
+            "final_ants": 83,
+            "food_gathered": 142,
+            "hive_final": 48,
+            "hive_peak": 49,
+            "initial_ants": 1,
+            "peak_ants": 86,
+            "peak_ants_turn": 179,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 187,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 2,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.8737,
+            "ants_lost": 12,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.2219,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 22,
+              "explored_fraction": 0.5286,
+              "food_gathered": 24,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 43,
+              "explored_fraction": 0.8457,
+              "food_gathered": 55,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 59,
+              "explored_fraction": 1.0,
+              "food_gathered": 83,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 81,
+              "explored_fraction": 1.0,
+              "food_gathered": 111,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 85,
+              "explored_fraction": 1.0,
+              "food_gathered": 137,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 83,
+              "explored_fraction": 1.0,
+              "food_gathered": 142,
+              "score": 1,
+              "turn": 187
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.2542,
+            "explored_squares": 1041,
+            "squares_occupied": 224
+          },
+          "growth": {
+            "ant_turns": 2078,
+            "ants_spawned": 19,
+            "final_ants": 0,
+            "food_gathered": 18,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 17,
+            "peak_ants_turn": 114,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 187,
+            "status": "eliminated",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": -2,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.0,
+            "ants_lost": 19,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1846,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.2063,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 13,
+              "explored_fraction": 0.2292,
+              "food_gathered": 12,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 17,
+              "explored_fraction": 0.2405,
+              "food_gathered": 16,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 15,
+              "explored_fraction": 0.2532,
+              "food_gathered": 17,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.2542,
+              "food_gathered": 18,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 0,
+              "explored_fraction": 0.2542,
+              "food_gathered": 18,
+              "score": 1,
+              "turn": 187
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 187,
+      "reached_turn_limit": false,
+      "seating": [
+        "InfluenceBot",
+        "AdvancedBot"
+      ],
+      "seed": 42,
+      "turn_limit": 300,
+      "winning_turn": 187
+    },
+    {
+      "cutoff": "rank stabilized",
+      "engine_error": null,
+      "game_length": 272,
+      "land_squares": 3092,
+      "map": "maps/random_walk/random_walk_02p_01.map",
+      "map_cols": 64,
+      "map_rows": 64,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.2507,
+            "explored_squares": 1027,
+            "squares_occupied": 219
+          },
+          "growth": {
+            "ant_turns": 3366,
+            "ants_spawned": 25,
+            "final_ants": 3,
+            "food_gathered": 24,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 20,
+            "peak_ants_turn": 177,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 272,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 0,
+          "score_diff": -3,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.12,
+            "ants_lost": 22,
+            "hill_outcome": "all_razed",
+            "hills_lost": 1,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1431,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1738,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.1909,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 12,
+              "explored_fraction": 0.2065,
+              "food_gathered": 12,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 17,
+              "explored_fraction": 0.2344,
+              "food_gathered": 16,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 19,
+              "explored_fraction": 0.2424,
+              "food_gathered": 20,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 17,
+              "explored_fraction": 0.249,
+              "food_gathered": 21,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 17,
+              "explored_fraction": 0.2502,
+              "food_gathered": 23,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 4,
+              "explored_fraction": 0.2507,
+              "food_gathered": 24,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 3,
+              "explored_fraction": 0.2507,
+              "food_gathered": 24,
+              "score": 0,
+              "turn": 272
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 1.0,
+            "explored_squares": 4096,
+            "squares_occupied": 2190
+          },
+          "growth": {
+            "ant_turns": 15530,
+            "ants_spawned": 132,
+            "final_ants": 117,
+            "food_gathered": 151,
+            "hive_final": 20,
+            "hive_peak": 26,
+            "initial_ants": 1,
+            "peak_ants": 118,
+            "peak_ants_turn": 250,
+            "score_peak": 3
+          },
+          "opponent_score": 0,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 272,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 3,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.8864,
+            "ants_lost": 15,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 1
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.2209,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 14,
+              "explored_fraction": 0.3804,
+              "food_gathered": 13,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 26,
+              "explored_fraction": 0.7009,
+              "food_gathered": 27,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 44,
+              "explored_fraction": 0.9744,
+              "food_gathered": 59,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 66,
+              "explored_fraction": 1.0,
+              "food_gathered": 87,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 84,
+              "explored_fraction": 1.0,
+              "food_gathered": 103,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 94,
+              "explored_fraction": 1.0,
+              "food_gathered": 119,
+              "score": 1,
+              "turn": 210
+            },
+            {
+              "ants": 115,
+              "explored_fraction": 1.0,
+              "food_gathered": 130,
+              "score": 1,
+              "turn": 240
+            },
+            {
+              "ants": 117,
+              "explored_fraction": 1.0,
+              "food_gathered": 149,
+              "score": 1,
+              "turn": 270
+            },
+            {
+              "ants": 117,
+              "explored_fraction": 1.0,
+              "food_gathered": 151,
+              "score": 3,
+              "turn": 272
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 272,
+      "reached_turn_limit": false,
+      "seating": [
+        "AdvancedBot",
+        "InfluenceBot"
+      ],
+      "seed": 101,
+      "turn_limit": 300,
+      "winning_turn": 272
+    },
+    {
+      "cutoff": "lone survivor",
+      "engine_error": null,
+      "game_length": 209,
+      "land_squares": 3092,
+      "map": "maps/random_walk/random_walk_02p_01.map",
+      "map_cols": 64,
+      "map_rows": 64,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 1.0,
+            "explored_squares": 4096,
+            "squares_occupied": 1938
+          },
+          "growth": {
+            "ant_turns": 7733,
+            "ants_spawned": 93,
+            "final_ants": 82,
+            "food_gathered": 123,
+            "hive_final": 31,
+            "hive_peak": 37,
+            "initial_ants": 1,
+            "peak_ants": 82,
+            "peak_ants_turn": 208,
+            "score_peak": 3
+          },
+          "opponent_score": 0,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 209,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 3,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.8817,
+            "ants_lost": 11,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 1
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 6,
+              "explored_fraction": 0.2209,
+              "food_gathered": 5,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 14,
+              "explored_fraction": 0.4814,
+              "food_gathered": 14,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 27,
+              "explored_fraction": 0.7935,
+              "food_gathered": 31,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 41,
+              "explored_fraction": 0.9807,
+              "food_gathered": 64,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 59,
+              "explored_fraction": 1.0,
+              "food_gathered": 90,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 72,
+              "explored_fraction": 1.0,
+              "food_gathered": 107,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 82,
+              "explored_fraction": 1.0,
+              "food_gathered": 123,
+              "score": 3,
+              "turn": 209
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.2314,
+            "explored_squares": 948,
+            "squares_occupied": 185
+          },
+          "growth": {
+            "ant_turns": 1973,
+            "ants_spawned": 18,
+            "final_ants": 0,
+            "food_gathered": 17,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 15,
+            "peak_ants_turn": 148,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 209,
+            "status": "eliminated",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 0,
+          "score_diff": -3,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.0,
+            "ants_lost": 18,
+            "hill_outcome": "all_razed",
+            "hills_lost": 1,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1431,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1738,
+              "food_gathered": 7,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.1936,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.2036,
+              "food_gathered": 12,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 15,
+              "explored_fraction": 0.2209,
+              "food_gathered": 15,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 13,
+              "explored_fraction": 0.2278,
+              "food_gathered": 17,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 0,
+              "explored_fraction": 0.2314,
+              "food_gathered": 17,
+              "score": 0,
+              "turn": 209
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 209,
+      "reached_turn_limit": false,
+      "seating": [
+        "InfluenceBot",
+        "AdvancedBot"
+      ],
+      "seed": 101,
+      "turn_limit": 300,
+      "winning_turn": 209
+    },
+    {
+      "cutoff": "lone survivor",
+      "engine_error": null,
+      "game_length": 210,
+      "land_squares": 3092,
+      "map": "maps/random_walk/random_walk_02p_01.map",
+      "map_cols": 64,
+      "map_rows": 64,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 0.2327,
+            "explored_squares": 953,
+            "squares_occupied": 181
+          },
+          "growth": {
+            "ant_turns": 1750,
+            "ants_spawned": 11,
+            "final_ants": 0,
+            "food_gathered": 10,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 11,
+            "peak_ants_turn": 108,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 210,
+            "status": "eliminated",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 1,
+          "score_diff": -2,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.0,
+            "ants_lost": 11,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1431,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1711,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.1895,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.2312,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 11,
+              "explored_fraction": 0.2322,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.2322,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 0,
+              "explored_fraction": 0.2327,
+              "food_gathered": 10,
+              "score": 1,
+              "turn": 210
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 1.0,
+            "explored_squares": 4096,
+            "squares_occupied": 1923
+          },
+          "growth": {
+            "ant_turns": 8819,
+            "ants_spawned": 103,
+            "final_ants": 93,
+            "food_gathered": 111,
+            "hive_final": 9,
+            "hive_peak": 14,
+            "initial_ants": 1,
+            "peak_ants": 94,
+            "peak_ants_turn": 193,
+            "score_peak": 1
+          },
+          "opponent_score": 1,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 210,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 2,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.9029,
+            "ants_lost": 10,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.2495,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 13,
+              "explored_fraction": 0.4868,
+              "food_gathered": 12,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 25,
+              "explored_fraction": 0.7981,
+              "food_gathered": 30,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 48,
+              "explored_fraction": 0.9534,
+              "food_gathered": 55,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 65,
+              "explored_fraction": 1.0,
+              "food_gathered": 76,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 83,
+              "explored_fraction": 1.0,
+              "food_gathered": 93,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 93,
+              "explored_fraction": 1.0,
+              "food_gathered": 111,
+              "score": 1,
+              "turn": 210
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 210,
+      "reached_turn_limit": false,
+      "seating": [
+        "AdvancedBot",
+        "InfluenceBot"
+      ],
+      "seed": 202,
+      "turn_limit": 300,
+      "winning_turn": 210
+    },
+    {
+      "cutoff": "rank stabilized",
+      "engine_error": null,
+      "game_length": 196,
+      "land_squares": 3092,
+      "map": "maps/random_walk/random_walk_02p_01.map",
+      "map_cols": 64,
+      "map_rows": 64,
+      "players": [
+        {
+          "coverage": {
+            "explored_fraction": 1.0,
+            "explored_squares": 4096,
+            "squares_occupied": 1914
+          },
+          "growth": {
+            "ant_turns": 7913,
+            "ants_spawned": 90,
+            "final_ants": 84,
+            "food_gathered": 102,
+            "hive_final": 13,
+            "hive_peak": 14,
+            "initial_ants": 1,
+            "peak_ants": 84,
+            "peak_ants_turn": 188,
+            "score_peak": 3
+          },
+          "opponent_score": 0,
+          "outcome": "win",
+          "policy": "InfluenceBot",
+          "rank": 0,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 196,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 3,
+          "score_diff": 3,
+          "seat": "player_0",
+          "survival": {
+            "ant_survival_rate": 0.9333,
+            "ants_lost": 6,
+            "hill_outcome": "intact",
+            "hills_lost": 0,
+            "hills_owned": 1,
+            "opponent_hills_razed": 1
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.2495,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 17,
+              "explored_fraction": 0.5725,
+              "food_gathered": 16,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 33,
+              "explored_fraction": 0.8232,
+              "food_gathered": 34,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 50,
+              "explored_fraction": 1.0,
+              "food_gathered": 54,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 71,
+              "explored_fraction": 1.0,
+              "food_gathered": 77,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 80,
+              "explored_fraction": 1.0,
+              "food_gathered": 95,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 84,
+              "explored_fraction": 1.0,
+              "food_gathered": 102,
+              "score": 3,
+              "turn": 196
+            }
+          ]
+        },
+        {
+          "coverage": {
+            "explored_fraction": 0.2034,
+            "explored_squares": 833,
+            "squares_occupied": 153
+          },
+          "growth": {
+            "ant_turns": 1522,
+            "ants_spawned": 10,
+            "final_ants": 2,
+            "food_gathered": 9,
+            "hive_final": 0,
+            "hive_peak": 1,
+            "initial_ants": 1,
+            "peak_ants": 10,
+            "peak_ants_turn": 72,
+            "score_peak": 1
+          },
+          "opponent_score": 3,
+          "outcome": "loss",
+          "policy": "AdvancedBot",
+          "rank": 1,
+          "reliability": {
+            "crash_events": 0,
+            "crashed": false,
+            "ignored_orders": 0,
+            "ignored_turns": 0,
+            "invalid": false,
+            "invalid_orders": 0,
+            "invalid_turns": 0,
+            "player_turns": 196,
+            "status": "survived",
+            "stderr_lines": 0,
+            "timed_out": false,
+            "timeout_events": 0
+          },
+          "score": 0,
+          "score_diff": -3,
+          "seat": "player_1",
+          "survival": {
+            "ant_survival_rate": 0.2,
+            "ants_lost": 8,
+            "hill_outcome": "all_razed",
+            "hills_lost": 1,
+            "hills_owned": 1,
+            "opponent_hills_razed": 0
+          },
+          "timeline": [
+            {
+              "ants": 1,
+              "explored_fraction": 0.0588,
+              "food_gathered": 0,
+              "score": 1,
+              "turn": 0
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.1431,
+              "food_gathered": 6,
+              "score": 1,
+              "turn": 30
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1711,
+              "food_gathered": 8,
+              "score": 1,
+              "turn": 60
+            },
+            {
+              "ants": 10,
+              "explored_fraction": 0.189,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 90
+            },
+            {
+              "ants": 9,
+              "explored_fraction": 0.1951,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 120
+            },
+            {
+              "ants": 8,
+              "explored_fraction": 0.1965,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 150
+            },
+            {
+              "ants": 7,
+              "explored_fraction": 0.2014,
+              "food_gathered": 9,
+              "score": 1,
+              "turn": 180
+            },
+            {
+              "ants": 2,
+              "explored_fraction": 0.2034,
+              "food_gathered": 9,
+              "score": 0,
+              "turn": 196
+            }
+          ]
+        }
+      ],
+      "ranking_turn": 196,
+      "reached_turn_limit": false,
+      "seating": [
+        "InfluenceBot",
+        "AdvancedBot"
+      ],
+      "seed": 202,
+      "turn_limit": 300,
+      "winning_turn": 196
+    }
+  ],
+  "pairs": [
+    {
+      "games": [
+        {
+          "player_0": "AdvancedBot",
+          "player_0_outcome": "draw"
+        },
+        {
+          "player_0": "InfluenceBot",
+          "player_0_outcome": "draw"
+        }
+      ],
+      "map": "maps/maze/maze_02p_01.map",
+      "points": {
+        "AdvancedBot": 1.0,
+        "InfluenceBot": 1.0
+      },
+      "result": "level",
+      "seed": 42
+    },
+    {
+      "games": [
+        {
+          "player_0": "AdvancedBot",
+          "player_0_outcome": "draw"
+        },
+        {
+          "player_0": "InfluenceBot",
+          "player_0_outcome": "draw"
+        }
+      ],
+      "map": "maps/maze/maze_02p_01.map",
+      "points": {
+        "AdvancedBot": 1.0,
+        "InfluenceBot": 1.0
+      },
+      "result": "level",
+      "seed": 101
+    },
+    {
+      "games": [
+        {
+          "player_0": "AdvancedBot",
+          "player_0_outcome": "draw"
+        },
+        {
+          "player_0": "InfluenceBot",
+          "player_0_outcome": "draw"
+        }
+      ],
+      "map": "maps/maze/maze_02p_01.map",
+      "points": {
+        "AdvancedBot": 1.0,
+        "InfluenceBot": 1.0
+      },
+      "result": "level",
+      "seed": 202
+    },
+    {
+      "games": [
+        {
+          "player_0": "AdvancedBot",
+          "player_0_outcome": "loss"
+        },
+        {
+          "player_0": "InfluenceBot",
+          "player_0_outcome": "win"
+        }
+      ],
+      "map": "maps/maze/maze_02p_02.map",
+      "points": {
+        "AdvancedBot": 0.0,
+        "InfluenceBot": 2.0
+      },
+      "result": "InfluenceBot sweep",
+      "seed": 42
+    },
+    {
+      "games": [
+        {
+          "player_0": "AdvancedBot",
+          "player_0_outcome": "draw"
+        },
+        {
+          "player_0": "InfluenceBot",
+          "player_0_outcome": "win"
+        }
+      ],
+      "map": "maps/maze/maze_02p_02.map",
+      "points": {
+        "AdvancedBot": 0.5,
+        "InfluenceBot": 1.5
+      },
+      "result": "InfluenceBot edge",
+      "seed": 101
+    },
+    {
+      "games": [
+        {
+          "player_0": "AdvancedBot",
+          "player_0_outcome": "loss"
+        },
+        {
+          "player_0": "InfluenceBot",
+          "player_0_outcome": "win"
+        }
+      ],
+      "map": "maps/maze/maze_02p_02.map",
+      "points": {
+        "AdvancedBot": 0.0,
+        "InfluenceBot": 2.0
+      },
+      "result": "InfluenceBot sweep",
+      "seed": 202
+    },
+    {
+      "games": [
+        {
+          "player_0": "AdvancedBot",
+          "player_0_outcome": "loss"
+        },
+        {
+          "player_0": "InfluenceBot",
+          "player_0_outcome": "win"
+        }
+      ],
+      "map": "maps/random_walk/random_walk_02p_01.map",
+      "points": {
+        "AdvancedBot": 0.0,
+        "InfluenceBot": 2.0
+      },
+      "result": "InfluenceBot sweep",
+      "seed": 42
+    },
+    {
+      "games": [
+        {
+          "player_0": "AdvancedBot",
+          "player_0_outcome": "loss"
+        },
+        {
+          "player_0": "InfluenceBot",
+          "player_0_outcome": "win"
+        }
+      ],
+      "map": "maps/random_walk/random_walk_02p_01.map",
+      "points": {
+        "AdvancedBot": 0.0,
+        "InfluenceBot": 2.0
+      },
+      "result": "InfluenceBot sweep",
+      "seed": 101
+    },
+    {
+      "games": [
+        {
+          "player_0": "AdvancedBot",
+          "player_0_outcome": "loss"
+        },
+        {
+          "player_0": "InfluenceBot",
+          "player_0_outcome": "win"
+        }
+      ],
+      "map": "maps/random_walk/random_walk_02p_01.map",
+      "points": {
+        "AdvancedBot": 0.0,
+        "InfluenceBot": 2.0
+      },
+      "result": "InfluenceBot sweep",
+      "seed": 202
+    }
+  ],
+  "schema_version": 1,
+  "spec_sha256": "917690ad40a7c2cbe06f41f574e49f119c67e4495cc074453167528bd26e69af"
+}

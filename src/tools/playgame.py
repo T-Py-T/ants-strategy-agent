@@ -8,6 +8,7 @@ from optparse import OptionParser, OptionGroup
 import random
 import cProfile
 import json
+import shlex
 
 try:
     from StringIO import StringIO
@@ -461,33 +462,74 @@ def main(argv):
         return -1
 
 
+def _split_command(cmd):
+    """Split a bot command line into words, keeping filesystem paths whole.
+
+    Words follow POSIX shell quoting, so a quoted path holding spaces stays one
+    word. An unquoted path holding spaces splits into several words; adjacent
+    words are joined back when the joined text names an existing file. The
+    longest such run wins, so a file named after the leading part of a spaced
+    folder (``.../Application`` beside ``.../Application Support``) is never
+    taken for the path.
+    """
+    if os.name == "nt":
+        # Shell rules read backslashes as escapes; Windows also takes forward
+        # slashes, as the sandbox does when it splits the command again.
+        cmd = cmd.replace("\\", "/")
+    try:
+        words = shlex.split(cmd)
+    except ValueError:
+        # An apostrophe in an unquoted path is not a shell quote here; plain
+        # splitting keeps it, and shlex.join quotes it for the sandbox.
+        words = cmd.split()
+    merged = []
+    start = 0
+    while start < len(words):
+        end = start + 1
+        for stop in range(len(words), start + 1, -1):
+            if os.path.isfile(" ".join(words[start:stop])):
+                end = stop
+                break
+        merged.append(" ".join(words[start:end]))
+        start = end
+    return merged
+
+
+def get_cmd_wd(cmd, exec_rel_cwd=False):
+    """get the proper working directory from a command line"""
+    new_cmd = []
+    wd = None
+    for i, part in reversed(list(enumerate(_split_command(cmd)))):
+        if wd is None and os.path.exists(part):
+            wd = os.path.dirname(os.path.realpath(part))
+            basename = os.path.basename(part)
+            if i == 0:
+                if exec_rel_cwd:
+                    new_cmd.insert(0, os.path.join(".", basename))
+                else:
+                    new_cmd.insert(0, part)
+            else:
+                new_cmd.insert(0, basename)
+        else:
+            new_cmd.insert(0, part)
+    return wd, shlex.join(new_cmd)
+
+
+def get_cmd_name(cmd):
+    """get the name of a bot from the command line"""
+    words = _split_command(cmd)
+    for part in reversed(words):
+        if os.path.exists(part):
+            return os.path.basename(part)
+    # No word names a file (a program found on PATH, or a mistyped path):
+    # the last word still tells the bots apart in logs and results.
+    if words:
+        return os.path.basename(words[-1].rstrip("/")) or words[-1]
+    return cmd
+
+
 def run_rounds(opts, args):
     error_log_pattern = "{0}.bot{1}.error"
-
-    def get_cmd_wd(cmd, exec_rel_cwd=False):
-        """get the proper working directory from a command line"""
-        new_cmd = []
-        wd = None
-        for i, part in reversed(list(enumerate(cmd.split()))):
-            if wd == None and os.path.exists(part):
-                wd = os.path.dirname(os.path.realpath(part))
-                basename = os.path.basename(part)
-                if i == 0:
-                    if exec_rel_cwd:
-                        new_cmd.insert(0, os.path.join(".", basename))
-                    else:
-                        new_cmd.insert(0, part)
-                else:
-                    new_cmd.insert(0, basename)
-            else:
-                new_cmd.insert(0, part)
-        return wd, " ".join(new_cmd)
-
-    def get_cmd_name(cmd):
-        """get the name of a bot from the command line"""
-        for i, part in enumerate(reversed(cmd.split())):
-            if os.path.exists(part):
-                return os.path.basename(part)
 
     # this split of options is not needed, but left for documentation
     game_options = {

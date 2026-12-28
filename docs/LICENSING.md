@@ -14,7 +14,7 @@ license grant; their source and adapted portions are explicitly excluded.
 | Xathis Java reference | `docs/reference/xathis/` | Unchanged snapshot of Mathis Lichtenberger's first-place bot and postmortem | No verified license grant; excluded from the project license |
 | Xathis Python adaptation | `src/bots/xathis_bot.py` | Taylor-authored Python integration containing constants, structures, and methods adapted from the Xathis Java source | Mixed provenance; Taylor's original portions are Apache-2.0, but adapted portions have no verified grant and the file must not be treated as wholly Apache-2.0 |
 | Influence-map baseline | `src/bots/influence_bot.py` | Historical Tim Whitson strategy plus Taylor's protocol adaptation | Original portions have no verified license grant; excluded from the project license |
-| Retained run artifacts | `results/current-evidence-v1/`, `statistics.json`, `parallel_statistics.json` | Generated locally from the components above | Artifact data is provided with the repository; embedded source rights do not change |
+| Retained run artifacts | `results/current-evidence-v1/`, `results/policy-comparison-v1/`, `statistics.json`, `parallel_statistics.json` | Generated locally from the components above | Artifact data is provided with the repository; embedded source rights do not change |
 | Replay documentation image | `docs/assets/replay-current-evidence.png` | Project-generated browser capture of a retained replay rendered by the bundled visualizer | Apache-2.0 visualizer and project-generated data; exact source and method are recorded in `THIRD_PARTY_NOTICES.md` |
 
 ## Why Apache-2.0

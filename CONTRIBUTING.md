@@ -1,9 +1,11 @@
 # Contributing
 
 The repository is optimized for reproducible local work and one hosted merge
-gate per pull request. A useful contribution leaves a reviewer—and a hiring
-reader—able to follow the problem, the change, the validation, and the limits
-of the evidence.
+gate per pull request. A useful contribution leaves a reviewer able to follow
+the problem, the change, the validation, and the limits of the evidence.
+
+New to the project? [`docs/QUICKSTART.md`](docs/QUICKSTART.md) walks through
+install, tests, one real game, and the retained replay in a few minutes.
 
 ## Set up
 
@@ -19,8 +21,7 @@ files from `game_logs/`, local environments, credentials, or editor settings.
 
 Before choosing a larger piece of work, check the
 [`OPEN_PROBLEMS.md`](docs/OPEN_PROBLEMS.md) inventory. It records scoped open
-and held work, including what evidence would close an item; it is not a
-readiness or acceptance gate.
+and held work, including what evidence would close an item.
 
 ## Validate locally
 
@@ -28,8 +29,18 @@ Run the local gate before opening or updating a pull request:
 
 ```bash
 uv run --all-extras pre-commit run --all-files
-make test
+make pytest
+uv run make test
 ```
+
+`pre-commit` is enforced in two places: locally, through the installed hook and
+[`scripts/ci-local.sh`](scripts/ci-local.sh), and in CI whenever GitHub Actions
+runs for a pull request. CI calls the same script, so
+`RUN_INTEGRATION=1 ./scripts/ci-local.sh` reproduces the hosted hooks, unit
+tests, and integration game locally. Hosted Actions runs can be held by
+account billing, so a pull request may arrive without hosted results. The local
+gate is therefore mandatory: run it and report its result in the pull request
+rather than relying on hosted checks.
 
 Changes to benchmark behavior should also run the smallest relevant named
 match or benchmark target. Record the code revision, map, opponents, seeds,
@@ -37,8 +48,12 @@ turn cap, raw results, and limitations with any result presented as evidence.
 Use the [open-problems evidence guidance](docs/OPEN_PROBLEMS.md) when a result
 addresses or reduces an inventory item.
 
-GitHub Actions intentionally runs only for pull requests targeting `main`.
+GitHub Actions is the hosted merge gate for pull requests targeting `main`.
 Routine branch pushes should not be used as a test runner.
+
+Dependency and Dependabot updates follow
+[`docs/DEPENDENCY_UPDATES.md`](docs/DEPENDENCY_UPDATES.md), which says when to
+run the quick benchmark and when a retained evidence packet must be refreshed.
 
 ## Pull requests
 
@@ -57,8 +72,7 @@ Routine branch pushes should not be used as a test runner.
 
 ## Make the work easy to review
 
-For a contribution that should stand up to technical or hiring review, make
-the path inspectable rather than relying on a headline claim:
+Make the path inspectable rather than relying on a headline claim:
 
 1. State the problem and the scope of the proposed change.
 2. Point to the relevant implementation and explain the key design choice.
@@ -67,24 +81,8 @@ the path inspectable rather than relying on a headline claim:
 4. Call out what was not tested, what the evidence does not establish, and
    what remains open.
 
-This keeps engineering evidence separate from a résumé-style performance
-claim and gives the next contributor a clear starting point.
-
-## Tip-cites
-
-After a pull request is merged, record a compact pointer in the bank or the
-related documentation using the [tip-cite protocol](docs/OPEN_PROBLEMS.md#tip-cite-protocol):
-
-```text
-T-Py-T/ants-strategy-agent #<PR> <8-char-merge-tip>
-```
-
-Use the first eight hexadecimal characters of the **merge commit on `main`**,
-not the branch tip or an unmerged commit. A tip-cite identifies the reviewed
-revision; it does not create a `READY` status or strengthen evidence that was
-not retained. Never treat a merged pull request, passing checks, or a tip-cite
-as a standalone `READY` claim; readiness requires the project’s stated criteria
-and retained evidence.
+This keeps engineering evidence separate from headline performance claims and
+gives the next contributor a clear starting point.
 
 ## Licensing and provenance
 

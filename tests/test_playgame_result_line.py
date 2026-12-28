@@ -16,6 +16,8 @@ The "winner" field is one of:
 from __future__ import annotations
 
 import re
+import shlex
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -47,8 +49,8 @@ def _play_short(tmp_path: Path, *, bot_a: str = "HoldBot.py", bot_b: str = "Hold
         "--log_dir", str(tmp_path),
         "--turns", str(turns),
         "--map_file", str(MAP_2P),
-        "{0} {1}".format(sys.executable, SAMPLE_DIR / bot_a),
-        "{0} {1}".format(sys.executable, SAMPLE_DIR / bot_b),
+        shlex.join([sys.executable, str(SAMPLE_DIR / bot_a)]),
+        shlex.join([sys.executable, str(SAMPLE_DIR / bot_b)]),
         "--nolaunch",
     ]
     return subprocess.run(
@@ -109,8 +111,8 @@ def test_json_mode_suppresses_result_line(tmp_path: Path) -> None:
         "--turns", "100",
         "--map_file", str(MAP_2P),
         "--json",
-        "{0} {1}".format(sys.executable, SAMPLE_DIR / "HoldBot.py"),
-        "{0} {1}".format(sys.executable, SAMPLE_DIR / "HoldBot.py"),
+        shlex.join([sys.executable, str(SAMPLE_DIR / "HoldBot.py")]),
+        shlex.join([sys.executable, str(SAMPLE_DIR / "HoldBot.py")]),
         "--nolaunch",
     ]
     proc = subprocess.run(
@@ -121,3 +123,50 @@ def test_json_mode_suppresses_result_line(tmp_path: Path) -> None:
         "RESULT line should be suppressed in --json mode"
     )
     assert '"score"' in proc.stdout, "JSON output should include scores"
+
+
+@pytest.mark.parametrize("quoting", ["quoted", "unquoted"])
+def test_bots_under_folder_with_spaces_play(tmp_path: Path, quoting: str) -> None:
+    """Regression: a checkout or virtualenv under a folder whose name has a
+    space (such as macOS ``Application Support``) failed to start its bots,
+    because playgame split bot commands at every space. The interpreter and
+    the bot both live under such a folder here, written either shell-quoted
+    or as plain text."""
+
+    spaced = tmp_path / "Application Support" / "bots"
+    spaced.mkdir(parents=True)
+    interpreter = spaced / "python"
+    interpreter.symlink_to(sys.executable)
+    for name in ("HoldBot.py", "ants.py"):
+        shutil.copy(SAMPLE_DIR / name, spaced / name)
+    bot = spaced / "HoldBot.py"
+    if quoting == "quoted":
+        command = shlex.join([str(interpreter), str(bot)])
+    else:
+        command = "{0} {1}".format(interpreter, bot)
+
+    proc = subprocess.run(
+        [
+            sys.executable, str(PLAYGAME),
+            "--player_seed", "1",
+            "--end_wait=0.1",
+            "--log_dir", str(tmp_path / "logs"),
+            "--turns", "30",
+            "--map_file", str(MAP_2P),
+            command,
+            command,
+            "--nolaunch",
+        ],
+        cwd=str(REPO_ROOT), capture_output=True, text=True, timeout=120,
+    )
+
+    assert proc.returncode == 0, (
+        "playgame failed:\nstdout={0}\nstderr={1}".format(proc.stdout[-500:], proc.stderr[-500:])
+    )
+    m = RESULT_RE.search(proc.stdout)
+    assert m is not None, "no RESULT line on stdout:\n{0}".format(proc.stdout[-500:])
+    players = [p.groupdict() for p in PLAYER_RE.finditer(m.group("players"))]
+    assert [(p["name"], p["status"]) for p in players] == [
+        ("HoldBot.py", "survived"),
+        ("HoldBot.py", "survived"),
+    ]

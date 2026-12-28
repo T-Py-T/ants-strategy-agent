@@ -6,11 +6,69 @@ on:
   pull_request:
     branches: [main]
     types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
+  changes:
+    name: Detect image inputs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      docker: ${{ steps.filter.outputs.docker }}
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Filter changed paths
+        id: filter
+        uses: dorny/paths-filter@de90cc6fb38fc0963ad72b210f1f284cd68cea36 # v3.0.2
+        with:
+          filters: |
+            docker:
+              - 'Dockerfile'
+              - 'pyproject.toml'
+              - 'uv.lock'
+              - 'Makefile'
+              - 'src/**'
+
+  # pre-commit and pytest run on every pull request, documentation-only ones
+  # included, because the hooks and the README consistency tests guard docs.
+  precommit:
+    name: pre-commit hooks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+
+      # Runs `uv run --all-extras pre-commit run --all-files`, the documented
+      # contributor gate. The pytest hook is skipped here only because the
+      # pytest job runs the same suite on every supported Python.
+      - name: Run pre-commit
+        env:
+          RUN_PRECOMMIT: "1"
+          RUN_UNIT_TESTS: "0"
+          SKIP: pytest
+        run: ./scripts/ci-local.sh
+
   pytest:
     name: Unit tests (Python ${{ matrix.python-version }})
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
@@ -21,22 +79,21 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install uv
-        uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
 
-      - name: Set up Python ${{ matrix.python-version }}
-        run: uv python install ${{ matrix.python-version }}
-
-      - name: Sync project (all extras)
-        run: uv sync --all-extras --python ${{ matrix.python-version }}
-
       - name: Run pytest
-        run: uv run --python ${{ matrix.python-version }} pytest -v
+        env:
+          PYTHON_VERSION: ${{ matrix.python-version }}
+          RUN_PRECOMMIT: "0"
+          RUN_UNIT_TESTS: "1"
+        run: ./scripts/ci-local.sh
 
   integration:
     name: Integration test (make test)
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     needs: pytest
 
     steps:
@@ -44,28 +101,23 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install uv
-        uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
 
-      - name: Set up Python
-        run: uv python install 3.13
-
-      - name: Sync project
-        run: uv sync --all-extras
-
-      - name: Put uv venv on PATH
-        # Prepend ./.venv/bin so the Makefile's bare `python3` invocations
-        # resolve to the uv-managed interpreter that has the project deps.
-        run: echo "${{ github.workspace }}/.venv/bin" >> "$GITHUB_PATH"
-
       - name: Run a real game (30 turns, 2 players) via make
-        run: make test
+        env:
+          RUN_PRECOMMIT: "0"
+          RUN_UNIT_TESTS: "0"
+          RUN_INTEGRATION: "1"
+        run: ./scripts/ci-local.sh
 
   docker:
     name: Docker image builds and runs make test
     runs-on: ubuntu-latest
-    needs: pytest
+    timeout-minutes: 30
+    needs: [changes, pytest]
+    if: github.event_name == 'workflow_dispatch' || needs.changes.outputs.docker == 'true'
 
     steps:
       - name: Check out repository
